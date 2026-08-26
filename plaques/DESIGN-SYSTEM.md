@@ -183,7 +183,7 @@ name like "Downstairs Living Room" — split here into kicker
 ## QR codes
 
 - **Room plaques:** `site_url` (from `mkdocs.yml`) + the room's `url` in
-  `rooms.yml`, e.g. `https://kane-f.github.io/straddie/house/kitchen/`.
+  `rooms.yml`, e.g. `https://stay.straddie.link/house/kitchen/`.
   `generate.py` reads `site_url` straight out of `mkdocs.yml` with a
   regex (it can't use a plain YAML parser — `mkdocs.yml` has custom
   `!!python/name:` tags for its Markdown extensions), so the QR targets
