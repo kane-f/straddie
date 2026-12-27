@@ -36,3 +36,7 @@ secrets.*
 # Palette review sheet from plaques/swatches.py — a working file, not a
 # deliverable.
 /plaques/output/swatches.png
+
+# Downstairs TV posters: the QR code and caption hold the guest Wi-Fi
+# password. Regenerate with tv-posters/make_tv_posters.py.
+/tv-posters/downstairs-lounge/
