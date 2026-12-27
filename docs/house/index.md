@@ -1,51 +1,43 @@
 ---
-title: House Guide
-description: Room-by-room guide to using everything in the house.
+title: The House
+description: Bedrooms, bathrooms, and what's in the house.
 section: house
-tags: [house]
+tags: [house, bedrooms]
 last_reviewed: 2026-12-28
-source: ingest/welcome-pack-2024.md
 status: review
 ---
 
-# House Guide
+# The House
 
-The Lookout Beach House is a two-storey holiday home. This guide covers it
-room by room.
+A two-storey holiday home at Point Lookout with ocean views, four bedrooms,
+and two lounges.
 
-## House Layout
+## Bedrooms
 
-- **Upstairs:** open-plan [lounge](living-upstairs/index.md),
-  [dining room](dining/index.md) and [kitchen](kitchen/index.md), the
-  [Main bedroom](bedrooms/main/index.md) with its ensuite and walk-in robe,
-  and the upstairs [balcony](balcony/index.md)
-- **Downstairs:** the front door, the
-  [downstairs lounge](living-downstairs/index.md), the Flinders, Frenchmans
-  and Cylinder [bedrooms](bedrooms/index.md), the
-  [bathroom](bathroom/index.md), a separate toilet, the
-  [laundry](laundry/index.md), and the downstairs balcony
+| Bedroom | Floor | Beds | Air conditioning | Bathroom |
+| --- | --- | --- | --- | --- |
+| Main | Upstairs | One queen | Yes | Ensuite |
+| Cylinder | Downstairs | One queen | Yes | Shared |
+| Frenchmans | Downstairs | One queen | Yes | Shared |
+| Flinders | Downstairs | Two singles | No | Shared |
+
+The three downstairs bedrooms share a bathroom, with a bath and a shower, and
+a separate toilet.
+
+## Living Areas
+
+- **Upstairs:** open-plan kitchen, dining room, and lounge, opening onto a
+  balcony with an outdoor table, a BBQ, and an ocean view
+- **Downstairs:** a second lounge with an Xbox, a laundry, and another balcony
+
+The lounge and dining room upstairs have air conditioning. The downstairs
+lounge has a ceiling fan.
 
 ## Location
 
 - **~5 minute walk** to the beach, the pub, and the bowls club
 - **~15 minute walk** to the shops
-- **~45 minute walk** to the centre of Point Lookout, including the
-  gorge, ice-cream places, and the surf club
+- **~45 minute walk** to the centre of Point Lookout, including the gorge,
+  ice-cream places, and the surf club
 
-## Rooms
-
-<div class="grid cards" markdown>
-
--   **[Kitchen](kitchen/index.md)**
--   **[Dining Room](dining/index.md)**
--   **[Upstairs Living Room](living-upstairs/index.md)**
--   **[Downstairs Living Room](living-downstairs/index.md)**
--   **[Balcony](balcony/index.md)**
--   **[Bedrooms](bedrooms/index.md)**
--   **[Bathroom](bathroom/index.md)**
--   **[Laundry](laundry/index.md)**
-
-</div>
-
-For how things work, see [Appliances](../appliances/index.md) and
-[Technology & Wi-Fi](../technology/index.md).
+See the [Photo Gallery](../gallery/index.md) for a look around.

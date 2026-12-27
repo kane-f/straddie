@@ -56,7 +56,7 @@ touchscreens) to move through the rest of that section.
 ### Bedrooms
 
 Each bedroom is named after a Point Lookout beach — see
-[Bedrooms](../house/bedrooms/index.md) for the full overview.
+[The House](../house/index.md#bedrooms) for the beds in each.
 
 #### Cylinder
 

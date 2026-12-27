@@ -1,114 +1,67 @@
 ---
 title: Before You Come
-description: What to know before you arrive — access, check-in, Wi-Fi, what's provided, and what to bring.
+description: Check-in, parking, what's provided, what to bring, and house rules.
 section: before-you-come
-tags: [arrival, check-in, wifi, before-you-come]
+tags: [arrival, check-in, parking, house-rules]
 last_reviewed: 2026-12-28
-source: ingest/welcome-pack-2024.md
 status: review
 ---
 
 # Before You Come
 
-## Things You Should Know Before You Arrive
-
-!!! tip "Quick summary"
-    - Check-in is any time after **2pm**
-    - Check-out is **10am** or earlier
-    - Basic kitchen and bathroom supplies are provided
-    - Please don't host parties/events or smoke in the house or on the balcony, and keep noise down after 11pm
-    - Wi-Fi details are on the fridge in the house
-    - The double carport downstairs is used by another unit — please don't park there
-
-## Arrival & Access
-
-**Finding the key:** the house key is kept in a lockbox at the property.
-Mel (your property manager) will send you its location and the code ahead of
-your stay. If you haven't received them by check-in day, give Mel a call — see
-[Need Help?](../help/index.md).
-
-!!! warning "Before you leave"
-    Please return the key to the lockbox before you check out — see
-    [Before You Leave](../before-you-leave/checkout.md).
-
 ## Check-In
 
-Check-in is any time after **2pm**. You'll find some basic kitchen and
-bathroom supplies in the house ready to use when you arrive.
+- Check-in is any time after **2pm**. Check-out is **10am** or earlier.
+- The key is in a lockbox at the house. **Mel**, our property manager, will
+  send you its location and the code before your stay.
+- Haven't heard by check-in day, or need a hand? Call Mel at Stradbroke Island
+  Coastal Homes on [0418 859 564](tel:+61418859564).
 
-## What's Already Provided
+!!! tip "Save these before you travel"
+    Keep Mel's number and the house's street address from your booking on your
+    phone. In an emergency, call [000](tel:000).
 
-Basic amenities are provided to get you started — enough for a night or
-two without needing a shop run:
+## Parking
 
-- Basic kitchen supplies
-- Basic bathroom supplies
-- Hair dryers
-- Board games and cards (dining area sideboard)
-- Books throughout the house (please leave them for other guests)
-- Xbox, and a dock for your own Nintendo Switch (downstairs living room)
-- A baby cot and high chair (stored in the
-  [Flinders bedroom](../house/bedrooms/flinders/index.md))
+Park in the garage under the house or on the street. The double carport
+downstairs belongs to another unit, so please don't park there.
 
-## Things to Bring / Don't Need to Bring
+We don't know of a public EV charger on the island. The garage has a power
+point (up high) you can use with your own portable charger.
 
-If you're staying longer than a night or two, we'd recommend bringing a
-few extra consumables, since what's provided is only enough to get you
-started:
+## What's Provided
+
+There are enough basic kitchen and bathroom supplies for a night or two.
+You'll also find:
+
+- Wi-Fi, with the details on the fridge
+- Towels and hair dryers
+- Washing machine, dryer, iron, and ironing board
+- A gas BBQ
+- A kids' cot and highchair
+- Board games, cards, and plenty of books
+- An Xbox, and a dock for your own Nintendo Switch
+
+## What To Bring
+
+For longer stays, bring extra:
 
 - Toilet paper
 - Dishwasher tablets
-- Tea/coffee
 - Laundry powder
-- Coffee pods — the [coffee machine](../appliances/coffee-machine.md) takes Nespresso Original pods
-- Any other consumables you'll go through over a longer stay
+- Tea and coffee. The coffee machine takes **Nespresso Original** pods.
 
-## Important House Information
+For the island, pack sunscreen, a hat, insect repellent, and water bottles.
+Shops are limited, but Woolworths delivers if you book ahead.
 
-**House rules:**
+## House Rules
 
 - Please don't host parties or events
-- Only registered guests are allowed to stay overnight
-- Please don't smoke in the house or on the balcony/decks
-- Please keep noise down after 11pm
-- Please don't eat in bedrooms or on the sofas
-- Please don't sit on the sofas in wet swimwear or wet clothes — it can leave stains
-- Please wash any dishes prior to checkout
-- Any damages are paid for out of the security deposit
-- There's a tap on the front balcony for washing sand off your feet —
-  using it before heading inside helps keep sand out of the house
-- If you use the baby cot or high chair, please give them a clean and
-  pack them away again afterwards
+- Only registered guests may stay overnight
+- Don't smoke in the house or on the balconies
+- Keep noise down after 11pm
+- Don't eat in the bedrooms or on the sofas
+- Don't sit on the sofas in wet swimwear
+- Any damage is paid for out of the security deposit
 
-!!! tip "Help us keep the plants happy"
-    There are live plants throughout the house — feel free to top up
-    their water reservoirs if you notice one's low. They're hardy and
-    hard to overwater, so there's no need to worry about doing it wrong.
-
-**Parking:** the double carport downstairs is used by another unit —
-please don't park there. Parking is available in the garage under the
-house or on the street. We don't know of a public EV charger on the
-island, but the garage has a power point (up high) you can use with your own
-portable charger.
-
-**BBQ gas bottle:** if it runs out, see [BBQ](../appliances/bbq.md).
-
-**Rubbish:** bins go out on Sunday, collected Monday morning — see
-[Before You Leave → Bins](../before-you-leave/checkout.md#bins).
-
-## Wi-Fi & Internet
-
-The Wi-Fi network name and password are on the fridge in the house.
-
-## Contact Information
-
-See [Need Help?](../help/index.md) for the property manager and full contact details.
-
-## Emergency Information
-
-See [Need Help?](../help/index.md#emergencies).
-
-## Island-Specific Preparation
-
-See the [Island Guide → Practical Info](../island/practical/index.md) for
-ferries, transport, and mobile coverage.
+The BBQ needs to be cleaned before you leave, or a cleaning fee applies.

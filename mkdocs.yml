@@ -1,6 +1,6 @@
-site_name: The Lookout Beach House — Guest Guide
-site_description: Everything you need to know to enjoy your stay at The Lookout Beach House, Point Lookout, North Stradbroke Island.
-site_url: https://stay.straddie.link/
+site_name: The Lookout Beach House
+site_description: Plan your stay at The Lookout Beach House, Point Lookout, North Stradbroke Island.
+site_url: https://straddie.link/
 repo_url: https://github.com/kane-f/straddie
 repo_name: kane-f/straddie
 edit_uri: edit/main/docs/
@@ -110,43 +110,6 @@ extra:
 nav:
   - Home: index.md
   - Before You Come: before-you-come/index.md
-  - House Guide:
-      - Overview: house/index.md
-      - Kitchen: house/kitchen/index.md
-      - Dining Room: house/dining/index.md
-      - Upstairs Living Room: house/living-upstairs/index.md
-      - Downstairs Living Room: house/living-downstairs/index.md
-      - Balcony: house/balcony/index.md
-      - Bathroom: house/bathroom/index.md
-      - Laundry: house/laundry/index.md
-      - Bedrooms:
-          - Overview: house/bedrooms/index.md
-          - Flinders: house/bedrooms/flinders/index.md
-          - Frenchmans: house/bedrooms/frenchmans/index.md
-          - Cylinder: house/bedrooms/cylinder/index.md
-          - Main: house/bedrooms/main/index.md
-  - Appliances & Tech:
-      - Appliances:
-          - Overview: appliances/index.md
-          - Fridge: appliances/fridge.md
-          - Oven: appliances/oven.md
-          - Cooktop: appliances/cooktop.md
-          - Microwave: appliances/microwave.md
-          - Dishwasher: appliances/dishwasher.md
-          - Coffee Machine: appliances/coffee-machine.md
-          - Washing Machine: appliances/washing-machine.md
-          - Dryer: appliances/dryer.md
-          - BBQ: appliances/bbq.md
-          - Solar & Energy: appliances/solar.md
-      - Technology & Wi-Fi: technology/index.md
-  - Island Guide:
-      - Overview: island/index.md
-      - Beaches & Swimming: island/beaches-and-swimming/index.md
-      - Food & Drink: island/food-and-drink/index.md
-      - Watering Holes: island/watering-holes/index.md
-      - Shopping & Essentials: island/shopping/index.md
-      - Things To Do: island/things-to-do/index.md
-      - Practical Info: island/practical/index.md
-  - Before You Leave: before-you-leave/checkout.md
-  - Need Help?: help/index.md
+  - Getting Here: getting-here/index.md
+  - The House: house/index.md
   - Photo Gallery: gallery/index.md

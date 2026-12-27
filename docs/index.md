@@ -1,38 +1,25 @@
 ---
 title: Welcome
-description: Guest guide for The Lookout Beach House, Point Lookout, North Stradbroke Island.
+description: Plan your stay at The Lookout Beach House, Point Lookout, North Stradbroke Island.
 template: home.html
 section: welcome
 tags: [welcome, start-here]
 last_reviewed: 2026-12-28
-source: ingest/welcome-pack-2024.md
 status: review
 ---
 
-Thanks for staying at The Lookout Beach House, on beautiful North
-Stradbroke Island. We've recently refreshed our house with lots of love to
-make a holiday house that we want to keep coming back to with our family.
-We love relaxing on the deck admiring the view, the easy walk to the
-beach, heading to the Gelati shop, or wandering to the pub for an
-afternoon drink. We hope you enjoy your stay.
+Thanks for choosing The Lookout Beach House, on beautiful North Stradbroke
+Island. We've refreshed it with lots of love, to make a holiday house our own
+family wants to keep coming back to. Here's what you need before you arrive.
 
 ## Start Here
 
-- **Check-in** is any time after 2pm — **check-out** is 10am or earlier.
-- Basic kitchen and bathroom supplies are provided.
-- A highchair and a kids' cot are stored in the
-  [Flinders bedroom](house/bedrooms/flinders/index.md).
-- There's an Xbox in the [Downstairs Living Room](house/living-downstairs/index.md).
-- Wi-Fi details are on the fridge in the house.
-- The double carport downstairs is used by another unit — please don't
-  park there. Parking is available in the garage under the house or on
-  the street.
-- BBQ gas bottle empty? See [BBQ](appliances/bbq.md).
-- Bins go out on Sunday, ready for Monday morning collection — see [Bins](before-you-leave/checkout.md#bins).
-- Property manager **Mel** (Stradbroke Island Coastal Homes) is your first
-  point of contact — see [Need Help?](help/index.md).
-
-## Where to next?
+- **Check-in** is any time after 2pm. **Check-out** is 10am or earlier.
+- **Book your ferry early**, especially in school holidays. See
+  [Getting Here](getting-here/index.md).
+- **Mel**, our property manager, will send you the lockbox location and code.
+- **Bring** extra supplies if you're staying more than a night or two. See
+  [Before You Come](before-you-come/index.md#what-to-bring).
 
 <div class="grid cards" markdown>
 
@@ -40,48 +27,38 @@ afternoon drink. We hope you enjoy your stay.
 
     ---
 
-    Arrival, check-in, Wi-Fi, what's provided, and what to bring.
+    Check-in, parking, what to bring, and house rules.
 
     [:octicons-arrow-right-24: Read more](before-you-come/index.md)
 
--   :material-home-city:{ .lg .middle } **House Guide**
+-   :material-ferry:{ .lg .middle } **Getting Here**
 
     ---
 
-    Room-by-room instructions for everything in the house.
+    Ferries, public transport, and getting to Point Lookout.
+
+    [:octicons-arrow-right-24: Read more](getting-here/index.md)
+
+-   :material-home-city:{ .lg .middle } **The House**
+
+    ---
+
+    Bedrooms, bathrooms, and what's provided.
 
     [:octicons-arrow-right-24: Read more](house/index.md)
-
--   :material-island:{ .lg .middle } **Island Guide**
-
-    ---
-
-    Beaches, food, things to do, and our recommendations.
-
-    [:octicons-arrow-right-24: Read more](island/index.md)
-
--   :material-clipboard-check:{ .lg .middle } **Before You Leave**
-
-    ---
-
-    The checkout checklist, including bins.
-
-    [:octicons-arrow-right-24: Read more](before-you-leave/checkout.md)
-
--   :material-lifebuoy:{ .lg .middle } **Need Help?**
-
-    ---
-
-    Contacts for house problems and emergencies.
-
-    [:octicons-arrow-right-24: Read more](help/index.md)
 
 -   :material-image-multiple:{ .lg .middle } **Photo Gallery**
 
     ---
 
-    Photos of the house and island.
+    The house and the island.
 
     [:octicons-arrow-right-24: Read more](gallery/index.md)
 
 </div>
+
+!!! tip "There's more when you arrive"
+    Once you're on the house Wi-Fi, open
+    [stay.straddie.link](https://stay.straddie.link/) for the full house guide,
+    our island tips, and controls for the lights, air conditioning, and music.
+    It only works at the house.
