@@ -3,30 +3,29 @@ title: Bedrooms
 description: The four bedrooms, each named after a Point Lookout beach.
 section: house
 tags: [bedrooms]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
 
 # Bedrooms
 
-The four bedrooms are each named after a beach on North Stradbroke Island —
-a nice bit of trivia if you're deciding which room to book, and a good
-excuse to go visit the real beach during your stay.
+The four bedrooms are named after beaches on North Stradbroke Island.
 
-<div class="grid cards" markdown>
+| Bedroom | Floor | Beds | Air conditioning | Bathroom |
+| --- | --- | --- | --- | --- |
+| [Main](main/index.md) | Upstairs | One queen | Yes | Ensuite |
+| [Cylinder](cylinder/index.md) | Downstairs | One queen | Yes | Shared |
+| [Frenchmans](frenchmans/index.md) | Downstairs | One queen | Yes | Shared |
+| [Flinders](flinders/index.md) | Downstairs | Two singles | No | Shared |
 
--   **[Flinders](flinders/index.md)**
--   **[Frenchmans](frenchmans/index.md)**
--   **[Cylinder](cylinder/index.md)**
--   **[Main](main/index.md)**
+The three downstairs bedrooms share the [bathroom](../bathroom/index.md) and
+separate toilet.
 
-</div>
-
-!!! tip "Stored in one of the downstairs bedrooms"
-    A highchair and a kids' cot are stored in one of the downstairs
-    bedrooms for guests to use. The Christmas tree and decorations are
-    also stored there.
+!!! tip "Cot and highchair"
+    A kids' cot and a highchair are stored in the
+    [Flinders](flinders/index.md) bedroom. The Christmas tree and decorations are kept there too. Please
+    clean the cot and highchair and pack them away after use.
 
 !!! warning "House rule"
-    Please don't eat in bedrooms or on the sofas.
+    Please don't eat in the bedrooms.

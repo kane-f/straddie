@@ -1,29 +1,31 @@
 ---
 title: Bathroom
-description: The downstairs bathroom — bath, shower, and vanity.
+description: The downstairs bathroom — bath, shower, and separate toilet.
 section: house
 tags: [bathroom]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/bathroom/*.jpeg (photos only — no text source yet)
-status: draft
+status: review
 ---
 
 # Bathroom
 
 ## Overview
 
-The downstairs bathroom, shared by the three downstairs bedrooms (the
-main bedroom has its own ensuite — see [Main](../bedrooms/main/index.md)).
-It has a bath with an overhead window, a separate walk-in shower, and a
+The downstairs bathroom is shared by the Flinders, Frenchmans and Cylinder
+bedrooms. It has a bath under the window, a separate walk-in shower, and a
 vanity.
 
-!!! info "PLACEHOLDER — content pending ingestion"
-    Nothing beyond what's visible in the photos has been confirmed yet —
-    towel supply, hot water quirks, and anything else worth knowing.
+The **toilet is in its own room** next to the bathroom.
 
-## Things Guests Often Miss
+The Main bedroom upstairs has its own [ensuite](../bedrooms/main/index.md).
 
-_Pending ingestion._
+## Good To Know
+
+- Basic supplies are provided to get you started. For a longer stay, bring
+  extra toilet paper.
+- Hair dryers are provided in the house.
+- Please leave used towels in the bathrooms when you check out.
 
 ## Photos
 

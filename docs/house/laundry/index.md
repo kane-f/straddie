@@ -1,38 +1,33 @@
 ---
 title: Laundry
-description: Washer, dryer, and everything you need to do a load.
+description: Washer, dryer, iron, and cleaning gear.
 section: house
 tags: [laundry]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/laundry/*.jpeg (photos only — no text source yet)
-status: draft
+status: review
 ---
 
 # Laundry
 
 ## Overview
 
-A downstairs laundry with an Asko washing machine and Asko heat-pump
-dryer, a sink, an iron and ironing board, and a mop and broom. The door
-out to the backyard is also through here. Hair dryers are also kept in
-the house — see [Before You Come](../../before-you-come/index.md#whats-already-provided).
+The laundry is downstairs, with a door out to the backyard.
 
-## How To Use Things
+- [Washing machine](../../appliances/washing-machine.md) (Asko), with the
+  [dryer](../../appliances/dryer.md) stacked on top of it
+- Sink and bench
+- Wall-mounted drying racks above the bench
+- Iron and ironing board
+- Stick vacuum, mop, and broom
 
-- [Washing Machine](../../appliances/washing-machine.md) — Asko
-- [Dryer](../../appliances/dryer.md) — Asko heat-pump
+!!! tip "Bring laundry powder"
+    What's in the house is only enough to get you started, so bring your own
+    if you're planning a few loads.
 
-!!! info "PLACEHOLDER — content pending ingestion"
-    The exact cycle guide and where the detergent is kept haven't been
-    confirmed yet — see the appliance pages above for what is known.
-
-!!! tip "Keep an eye out"
-    Kangaroos are sometimes spotted on the lawn right outside the
-    laundry door.
-
-## Things Guests Often Miss
-
-_Pending ingestion._
+!!! tip "Look outside"
+    Kangaroos sometimes rest on the lawn right outside the laundry door.
+    Please don't feed or approach them.
 
 ## Photos
 

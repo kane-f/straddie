@@ -1,45 +1,34 @@
 ---
 title: Coffee Machine
-description: The Breville pod coffee machine, and which pods fit it.
+description: The Breville Nespresso machine, and which pods fit it.
 section: appliances
 tags: [coffee, breville, kitchen]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: walkthrough notes 2026-08-21
-status: draft
+status: review
 ---
 
 # Coffee Machine
 
-## What It Is
+A Breville Nespresso pod machine, in the [kitchen](../house/kitchen/index.md).
 
-A Breville pod coffee machine.
+## Pods
 
-## Where It Is
+!!! tip "Buy Nespresso Original pods"
+    These are the small pods. Supermarket pods marked "Nespresso compatible"
+    also fit. **Nespresso Vertuo** and **Nescafé Dolce Gusto** pods don't, so
+    please don't force them.
 
-Kitchen.
+Bring your own pods for a longer stay, as the supplies in the house are only
+enough to get you started.
 
-## Quick Start
+## Making a Coffee
 
-!!! tip "Pods"
-    It takes standard **Nescafé-compatible pods** — not Nespresso pods.
-    If you're bringing your own, buy the Nescafé-compatible kind.
+1. Fill the water tank with fresh water and switch the machine on.
+2. Wait for it to heat up.
+3. Put in a pod, close the machine, and place your cup underneath.
+4. Choose your coffee size.
 
-## Tips
+## Before You Leave
 
-See [Before You Come](../before-you-come/index.md#things-to-bring-dont-need-to-bring) —
-if you use a pod coffee machine, it's worth bringing your own pods for a
-longer stay.
-
-## Troubleshooting
-
-_Pending ingestion._
-
-## Manual
-
-**Manufacturer:** Breville
-**Model:** _Pending ingestion — exact model not yet confirmed._
-**Manual:** _Pending ingestion — link once the model is confirmed._
-
-## Photos
-
-See the [Kitchen](../house/kitchen/index.md) page.
+Please empty the used pods and the drip tray.

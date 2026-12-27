@@ -8,10 +8,10 @@ as a static site on GitHub Pages.
 The goal is convenience: a guest standing in a room with a phone should be
 able to find what they need in 10–20 seconds, not read a manual.
 
-**Status:** the guide is largely written — the house, island, technology and
-appliance pages carry real content, and the site is deployed. Three pages are
-still placeholders: the checkout checklist, the bathroom guide, and the laundry
-guide. Run `python3 scripts/check_content.py` for the current list.
+**Status:** every page carries real, guest-ready content and the site is
+deployed at <https://stay.straddie.link/>. Keep drafting notes and open
+questions out of `docs/` — everything there is public. Put them in the pull
+request instead.
 
 ## Repository structure
 

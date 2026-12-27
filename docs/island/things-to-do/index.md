@@ -3,7 +3,7 @@ title: Things To Do
 description: Walks, wildlife, culture, diving, and everything else on the island.
 section: island
 tags: [things-to-do, walking, wildlife, fishing, diving, culture]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/straddie-guide.md, wider search 2026-08-21 (websites/phone numbers)
 status: review
 ---
@@ -17,7 +17,8 @@ For beaches, swimming, and surfing, see [Beaches & Swimming](../beaches-and-swim
 !!! warning "Respect Quandamooka Culture"
     The Quandamooka people are the Traditional Owners of Minjerribah
     (North Stradbroke Island). Some sites — Myora Springs, Brown Lake, Blue
-    Lake — hold cultural significance; stay on marked paths and tread lightly.
+    Lake — hold cultural significance; stay on marked paths and
+    tread lightly. Swimming isn't permitted at Myora Springs or Blue Lake.
 
 ## Walks & Nature
 
@@ -35,9 +36,11 @@ Whale Rock on the North Gorge Walk. Best in September/October. Bring
 binoculars.
 
 **Hike to Blue Lake** (5.2km return, 2–3 hours) — a moderate hike through
-Blue Lake National Park to a freshwater lake known as Karboora to the
-Quandamooka people. Trail starts near Dunwich. You can swim here. Wear
-sturdy shoes, bring water, avoid the midday heat, and check trail
+Naree Budjong Djara National Park to a freshwater lake known as Karboora to the
+Quandamooka people. The trail starts off Alfred Martin Way, east of Dunwich.
+**Please don't swim here.** It's a place of deep cultural significance, and
+the Quandamooka people ask visitors to stay out of the water. Wear sturdy
+shoes, bring water, avoid the midday heat, and check trail
 conditions with Queensland Parks before heading out.
 
 **Drive to Brown Lake (Bummiera)** — a perched freshwater lake with
@@ -51,16 +54,17 @@ is not permitted**, to preserve the site.
 ## Wildlife
 
 Kangaroos, wallabies, and koalas are often seen near Main Beach or along
-the North Gorge Walk — koalas particularly north of Amity Point, near
-Ballot Street.
+the North Gorge Walk. Koalas are often spotted around Amity Point.
 
-**Goannas & snakes:** lace monitors (goannas) are harmless but curious.
-Carpet pythons (non-venomous) and the occasional eastern brown snake
+**Goannas & snakes:** lace monitors (goannas) are curious, and will go after
+food left outside. Don't feed them. Carpet pythons (non-venomous) and the occasional eastern brown snake
 (venomous) may be seen in warmer months. Keep your distance; if you
 encounter a snake, stay calm and back away slowly — don't handle it.
+If someone is bitten, call **000** and keep them still.
 
 !!! danger "Injured animal?"
-    Call Wildlife Rescue Minjerribah: **0448 466 556**.
+    Call Wildlife Rescue Minjerribah on **0448 466 556**. If you can't get
+    through, call the 24-hour Redlands Wildlife Rescue on **(07) 3833 4031**.
 
 !!! tip "Our recommendation"
     Spot dolphins at Amity Point Jetty, especially early morning or late
@@ -98,8 +102,8 @@ settlement, and the island's maritime and mining history.
 
 **QUAMPI — Quandamooka Arts and Cultural Centre** (Dunwich —
 [quampi.com.au](https://quampi.com.au/), 1300 004 183) — art exhibitions,
-storytelling, and cultural workshops. Worth booking a workshop or tour
-in advance by phone, especially for groups — no online booking found.
+storytelling, and cultural workshops. Book workshops and
+tours ahead by phone, especially for groups.
 
 **Salt Water Murris Quandamooka Art Gallery** (Dunwich —
 [saltwatermurris.com](https://saltwatermurris.com/), +61 484 501 268) —
@@ -117,17 +121,12 @@ available.
 [Shopping & Essentials](../shopping/index.md)) — homewares, textiles,
 and gifts, good for souvenirs.
 
-**Straddie Tees** (Point Lookout) — island-themed apparel. _Trading name
-unconfirmed as of an August 2026 check — may now trade as "Straddie
-T-Shirts" or under a different shop name; no website or phone found
-under either name — worth confirming next visit._
-
 ## More Things To Do
 
 - **Golf** — North Stradbroke Island Golf Club (see
   [Watering Holes](../watering-holes/index.md) for contact details), a
   scenic 9-hole course near Dunwich with Moreton Bay views. All skill
-  levels. Book tee times ahead by phone — no online booking found; bring
+  levels. Book tee times ahead by phone, and bring
   cash (card facilities may be limited).
 - **Tennis** — public courts in Point Lookout, open to visitors and
   locals. Bring your own rackets and balls.

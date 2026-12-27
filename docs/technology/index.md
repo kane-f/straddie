@@ -3,7 +3,7 @@ title: Technology & Wi-Fi
 description: TVs, sound system, smart lights, Alexa, AC control, and Wi-Fi.
 section: technology
 tags: [technology, wifi, alexa, smart-home, tv, sonos, sensibo, tapo]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md, walkthrough notes 2026-08-21
 status: review
 ---
@@ -12,101 +12,95 @@ status: review
 
 ## Wi-Fi
 
-!!! warning "No credentials in this repository"
-    The Wi-Fi network name and password are never stored in this public
-    repository. See [Before You Come](../before-you-come/index.md#wi-fi-internet)
-    for how they're provided.
+The network name and password are on the fridge.
 
-The house runs a **mesh Wi-Fi network** for good coverage throughout —
-several units working together rather than one router. Please don't
-unplug, move, or reset any of the network equipment; if one part goes
-offline it can take the whole network down, and it's not something that
-can always be fixed remotely during your stay.
+The house uses several Wi-Fi units working together, so it should be good in
+every room. Please don't unplug, move, or reset any of them. Losing one can
+take the whole network down, and it can't always be fixed remotely.
+
+## What's In Each Room
+
+| Room | TV | Speaker | Smart lamps | Air conditioning |
+| --- | --- | --- | --- | --- |
+| Upstairs lounge | Yes | SONOS | 1 | Shared with dining room |
+| Dining room | — | SONOS | 1 | Shared with upstairs lounge |
+| Downstairs lounge | Yes | SONOS | 2 | None |
+| Main bedroom | Yes | SONOS | 2 | Yes |
+| Cylinder bedroom | — | Music and radio | 2 | Yes |
+| Frenchmans bedroom | — | Music and radio | 2 | Yes |
+| Flinders bedroom | — | Music and radio | 1 | None |
+
+## Room Controls
+
+You can run the lights, air conditioning, and music from your phone, with no
+app to install. When a TV is showing one of our beach posters, scan the room
+controls code beside the picture.
 
 ## TV
 
-The three TVs in the house (one in each living area, one in the main
-bedroom) are all **Samsung Frame TVs**.
+All three TVs are **Samsung Frame TVs**, which show artwork when they're not
+in use.
 
-- Feel free to add your own streaming service. If you do, sign out again
-  before you leave.
-- You can cast video content from your phone to the TVs.
-- ABC and SBS both have good libraries online if you're after something
-  different.
-- Being Frame TVs, they display **artwork** when not in use, then turn
-  to a black screen a few minutes after the room lights are turned off.
-- Want a black screen straight away instead of the artwork? Press and
-  hold the **power** button on the remote for about 5 seconds.
+- Sign in to your own streaming services if you like, but please **sign out
+  before you leave**.
+- You can cast video from your phone.
+- ABC iview and SBS On Demand are both free and have plenty to watch.
+- The screen goes black a few minutes after the room lights go off. To turn
+  it off straight away, hold the **power** button on the remote for about
+  5 seconds.
 
 ## Sound
 
-There are SONOS speakers through the house.
+There are SONOS speakers in both lounges, the dining room, and the Main
+bedroom.
 
-- The Spotify app can cast directly to the speakers.
-- To group speakers together, install the **SONOS** app on your mobile device.
+- Spotify can play directly to them.
+- To play the same music in several rooms, use the room controls or the
+  **SONOS** app.
+- The other three bedrooms have their own speakers, which can't be linked
+  with the rest.
 
 !!! note "Be a good neighbour"
-    Please keep the volume at a reasonable level when using the SONOS speakers.
+    Please keep the volume reasonable, especially after 11pm.
 
 ## Smart Lighting
 
-The lamps all have smart globes (**TP-Link Tapo**), controllable two ways:
+The lamps have smart globes. Change their brightness and colour from the room
+controls or with Alexa.
 
-- **Tapo app** — change brightness and colour from your phone.
-- **Voice control** — see [Alexa & Voice Control](#alexa-voice-control) below.
-
-!!! tip "A lamp flashing when you switch it on?"
-    That usually just means it's been factory-reset — a previous guest
-    or a power blip can trigger it. No need to try and fix it yourself;
-    just leave it and use a different lamp or the switch. The owners can
-    reconfigure it later.
+- **Leave lamps switched on at the wall**, or they won't respond.
+- **Lamp flashing?** It has lost its settings. Leave it for us to fix and use
+  another light.
 
 ## Alexa & Voice Control
 
-There's an Alexa device in every room. Besides voice control, they'll
-show you the weather and time at a glance.
-
-Alexa can control, house-wide:
-
-- **Lighting** — the Tapo smart lamps
-- **Air conditioning** — each AC has a Sensibo controller, so Alexa can
-  turn it on/off and set the temperature (see below)
-
-**Voice commands (lighting)**
+There's an Alexa device in every room. It controls the lamps and air
+conditioning, and shows the time and weather.
 
 > "Hey Alexa, turn on the lights"
 
-> "Hey Alexa, turn off the lights"
-
-> "Hey Alexa, turn on all the lights"
+> "Hey Alexa, turn off all the lights"
 
 > "Hey Alexa, set the lights to warm white"
 
-> "Hey Alexa, set the lights to green"
+> "Hey Alexa, turn on the Main bedroom AC"
 
-Each room page also has its own voice-command cheat sheet for that
-room's specific AC and lighting, e.g. "Hey Alexa, turn on the Main
-bedroom AC" — see [House Guide](../house/index.md).
+Each room with air conditioning has its own commands on its page in the
+[House Guide](../house/index.md).
 
-## Air Conditioning (Sensibo)
+## Air Conditioning
 
-Most bedrooms and the upstairs living area have air conditioning, each
-fitted with a **Sensibo** controller that's what makes Alexa voice
-control possible.
+There are four air conditioners: one shared by the upstairs lounge and dining
+room, and one each in the Main, Cylinder, and Frenchmans bedrooms. Use the
+room controls or Alexa.
 
-!!! warning "Flinders bedroom has no air conditioning"
-    Worth knowing when choosing a room, especially over summer.
+!!! warning "Rooms without air conditioning"
+    The Flinders bedroom and the downstairs lounge don't have it.
 
-Alexa can turn a room's AC on or off and set the temperature — see the
-individual room pages for the exact phrasing that works in each one.
+Please close doors and windows while it's on, and turn it off when you go
+out.
 
-## Other Technology
+## Games
 
-- **Xbox** — a white Xbox is set up in the [Downstairs Living Room](../house/living-downstairs/index.md)
-  for guests to use. It looks to be about 10 years old and is believed to
-  be an Xbox One-generation console rather than the current generation —
-  exact model still to be confirmed.
-- **Nintendo Switch** — there's a dock for a first-generation Nintendo
-  Switch, also in the [Downstairs Living Room](../house/living-downstairs/index.md).
-  Exactly what's provided alongside the dock (console, joy-cons, games)
-  is still being confirmed.
+There's an Xbox and a Nintendo Switch dock in the
+[Downstairs Living Room](../house/living-downstairs/index.md#games).

@@ -4,7 +4,7 @@ description: Guest guide for The Lookout Beach House, Point Lookout, North Strad
 template: home.html
 section: welcome
 tags: [welcome, start-here]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
@@ -20,9 +20,9 @@ afternoon drink. We hope you enjoy your stay.
 
 - **Check-in** is any time after 2pm — **check-out** is 10am or earlier.
 - Basic kitchen and bathroom supplies are provided.
-- A highchair and a kids' cot are stored in one of the downstairs
-  bedrooms — see [Bedrooms](house/bedrooms/index.md).
-- The Xbox is in the [Downstairs Living Room](house/living-downstairs/index.md).
+- A highchair and a kids' cot are stored in the
+  [Flinders bedroom](house/bedrooms/flinders/index.md).
+- There's an Xbox in the [Downstairs Living Room](house/living-downstairs/index.md).
 - Wi-Fi details are on the fridge in the house.
 - The double carport downstairs is used by another unit — please don't
   park there. Parking is available in the garage under the house or on

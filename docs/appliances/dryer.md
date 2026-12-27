@@ -3,44 +3,23 @@ title: Dryer
 description: The Asko heat-pump dryer.
 section: appliances
 tags: [laundry, asko, dryer]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: walkthrough notes 2026-08-21
-status: draft
+status: review
 ---
 
 # Dryer
 
-## What It Is
+An Asko heat-pump dryer, stacked on top of the washing machine in the
+[laundry](../house/laundry/index.md).
 
-An Asko heat-pump dryer.
+## Good To Know
 
-## Where It Is
-
-[Laundry](../house/laundry/index.md).
-
-## Quick Start
-
-_Pending ingestion — cycle guide to be confirmed. Being a heat-pump
-dryer, cycles typically run longer but gentler and cheaper to run than
-a standard vented/condenser dryer — worth knowing if a cycle seems slow._
-
-## Tips
-
-!!! tip "Make the most of the solar"
-    The house generates a lot of excess power during the day — see
-    [Solar & Energy](solar.md) for why running a load during daylight
-    hours is a good idea when it suits your plans.
-
-## Troubleshooting
-
-_Pending ingestion._
-
-## Manual
-
-**Manufacturer:** Asko
-**Model:** _Pending ingestion — exact model number not yet confirmed._
-**Manual:** _Pending ingestion — link once the model is confirmed._
-
-## Photos
-
-See the [Laundry](../house/laundry/index.md) page.
+- **It's slower than you may be used to.** Heat-pump dryers run cooler and
+  for longer. They use less power and are gentler on clothes.
+- **Clean the lint filter** after every load. A full filter makes it slower
+  still.
+- **Shake off sand** outside before washing or drying beach towels.
+- There are also drying racks on the laundry wall.
+- Running it during the day makes good use of the
+  [solar power](solar.md).
