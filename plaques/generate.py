@@ -121,15 +121,8 @@ def load_font(path: Path, size: int, index: int = 0) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(str(path), size, index=index)
 
 
-def site_url() -> str:
-    # mkdocs.yml uses custom !!python/name: tags (for markdown extensions)
-    # that yaml.safe_load can't parse, so pull this one value out with a
-    # regex instead of loading the whole file.
-    text = (REPO_ROOT / "mkdocs.yml").read_text()
-    match = re.search(r'^site_url:\s*(\S+)\s*$', text, re.MULTILINE)
-    if not match:
-        sys.exit("Couldn't find site_url in mkdocs.yml")
-    return match.group(1).strip().strip('"\'').rstrip("/")
+# Room plaques open the house guide, a separate private site (straddie-house).
+HOUSE_GUIDE_URL = "https://stay.straddie.link"
 
 
 def fit_cover(im: Image.Image, w: int, h: int) -> Image.Image:
@@ -389,7 +382,7 @@ def main():
     if missing:
         parser.error(f"unknown slug(s): {', '.join(missing)} — see --list")
 
-    base_url = site_url()
+    base_url = HOUSE_GUIDE_URL
     for room in targets:
         render_card(
             background_path=REPO_ROOT / room["background"],

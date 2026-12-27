@@ -3,7 +3,7 @@
 # Each entry describes one 5x7" plaque: what it's called, which page it
 # links to (via QR code), and which photo to use as the background.
 #
-# `url` is a path relative to `site_url` in mkdocs.yml — the generator
+# `url` is a path relative to `HOUSE_GUIDE_URL` in generate.py — the generator
 # builds the full QR link from the two, so this file never needs the
 # domain hardcoded in it.
 #

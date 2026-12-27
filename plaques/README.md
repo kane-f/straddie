@@ -58,8 +58,8 @@ Edit `plaques/rooms.yml`. Each entry is:
 - slug: kitchen                # output filename: plaques/output/kitchen.png
   name: Kitchen                # large text on the plaque
   kicker: Bedroom               # optional small-caps text above the name
-  url: house/kitchen/           # path relative to site_url in mkdocs.yml —
-                                 # the QR links to site_url + this path
+  url: house/kitchen/           # path on the house guide —
+                                 # the QR links to HOUSE_GUIDE_URL + this path
   background: docs/assets/images/house/kitchen/kitchen-island-and-cooktop.jpg
   color: "#B3D6CE"              # background colour — see DESIGN-SYSTEM.md
   color_name: Sea Glass

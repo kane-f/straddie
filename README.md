@@ -1,17 +1,21 @@
-# The Lookout Beach House — Guest Guide
+# The Lookout Beach House — public guide
 
-A mobile-first guest guide for The Lookout Beach House, Point Lookout, North
+A mobile-first guide for guests planning their stay at The Lookout Beach House, Point Lookout, North
 Stradbroke Island — built with [MkDocs](https://www.mkdocs.org/) and
 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), hosted
 as a static site on GitHub Pages.
 
-The goal is convenience: a guest standing in a room with a phone should be
-able to find what they need in 10–20 seconds, not read a manual.
+It covers what guests need **before they arrive**: check-in, getting here, what
+to bring, and what the house is like. It's published at
+<https://straddie.link/>.
 
-**Status:** every page carries real, guest-ready content and the site is
-deployed at <https://stay.straddie.link/>. Keep drafting notes and open
-questions out of `docs/` — everything there is public. Put them in the pull
-request instead.
+Everything for guests **already at the house** (rooms, appliances, the island,
+emergency contacts, checkout) is in the house guide, a separate private repo,
+`straddie-house`. That one opens only on the house network, at
+`stay.straddie.link`.
+
+Keep drafting notes and open questions out of `docs/`, as everything there is
+public. Put them in the pull request instead.
 
 ## Repository structure
 
@@ -19,22 +23,18 @@ request instead.
 .
 ├── docs/                  # Site content (source of truth)
 │   ├── index.md           # Welcome
-│   ├── before-you-come/
-│   ├── house/              # Room-by-room guides
-│   │   ├── kitchen/, living/, dining/, bedrooms/, bathrooms/, outdoor/, laundry/
-│   ├── appliances/         # One page per appliance, linked from room pages
-│   ├── technology/         # Wi-Fi, smart home, TV, sound
-│   ├── island/              # Beaches, food, things to do, practical info
-│   ├── before-you-leave/   # Checkout checklist, incl. bins
-│   ├── help/                # Contacts, emergencies
-│   ├── gallery/             # Photo gallery
-│   └── assets/images/       # Images referenced from docs/
-├── templates/               # Copy these when adding a new room/appliance page
-├── tools/skills/             # Specs for the AI skills that maintain this repo
-├── scripts/                 # check_content.py — link/heading validation
-├── ingest/                   # Drop source documents here (gitignored — see below)
-├── overrides/                # Material theme overrides (currently empty)
-├── .github/workflows/        # Build + deploy to GitHub Pages
+│   ├── before-you-come/   # Check-in, parking, what to bring, house rules
+│   ├── getting-here/      # Ferries and transport
+│   ├── house/             # Short overview of the house
+│   ├── gallery/           # Photo gallery
+│   └── assets/images/     # Images referenced from docs/ and the plaques
+├── plaques/               # Room plaques, linking to the house guide
+├── tv-posters/            # Pictures for the Frame TVs
+├── tools/skills/          # Specs for the AI skills that maintain this repo
+├── scripts/               # check_content.py — link/heading validation
+├── ingest/                # Drop source documents here (gitignored)
+├── overrides/             # Material theme overrides (home page)
+├── .github/workflows/     # Build + deploy to GitHub Pages
 ├── mkdocs.yml
 └── requirements.txt
 ```
@@ -70,13 +70,7 @@ mkdocs build --strict
 2. Content lives entirely in `docs/` as Markdown with YAML front matter
    (`title`, `description`, `section`, `tags`, `last_reviewed`, `source`,
    `status`). `status` is one of `draft`, `review`, `published`.
-3. Room pages (`docs/house/**`) follow `templates/room-page-template.md`.
-   Appliance/technology pages follow
-   `templates/appliance-page-template.md`. Copy the template, don't start
-   from a blank page.
-4. Room pages should **link** to the canonical appliance/technology page
-   rather than repeating instructions.
-5. Merging to `main` triggers `.github/workflows/deploy.yml`, which
+3. Merging to `main` triggers `.github/workflows/deploy.yml`, which
    validates the content, builds the site, and deploys it to GitHub Pages.
 
 ## Adding real content (the ingestion workflow)
@@ -97,9 +91,7 @@ This is designed so that maintaining the guide is eventually as simple as:
 - Nothing from `ingest/` is published without a human reviewing the
   resulting PR — see the Content Reviewer skill.
 
-Ingestion isn't wired up yet; the two existing guides that will seed this
-site are still sitting locally in `ingest/`, to be processed as a separate
-step.
+Ingestion isn't wired up yet.
 
 ## Rules
 

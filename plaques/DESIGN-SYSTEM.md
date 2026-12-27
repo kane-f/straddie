@@ -182,12 +182,9 @@ name like "Downstairs Living Room" — split here into kicker
 
 ## QR codes
 
-- **Room plaques:** `site_url` (from `mkdocs.yml`) + the room's `url` in
-  `rooms.yml`, e.g. `https://stay.straddie.link/house/kitchen/`.
-  `generate.py` reads `site_url` straight out of `mkdocs.yml` with a
-  regex (it can't use a plain YAML parser — `mkdocs.yml` has custom
-  `!!python/name:` tags for its Markdown extensions), so the QR targets
-  can never drift out of sync with the real site config.
+- **Room plaques:** `HOUSE_GUIDE_URL` in `generate.py` + the room's `url` in
+  `rooms.yml`, e.g. `https://stay.straddie.link/house/kitchen/`. That is the
+  house guide, a separate site, not the public site in this repo.
 - **Wi-Fi plaque:** a `WIFI:T:<security>;S:<ssid>;P:<password>;;` payload
   (the standard Wi-Fi QR format that auto-connects most phones), built
   from `plaques/wifi.local.yml` — which is gitignored and must never be
