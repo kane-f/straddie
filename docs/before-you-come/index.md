@@ -23,9 +23,9 @@ status: review
 ## Arrival & Access
 
 **Finding the key:** the house key is kept in a lockbox at the property.
-Mel (your property manager) will send you the lockbox code ahead of
-your stay. If you can't find the lockbox, give Mel a call — see [Need Help?](../help/index.md) for contact details.
-Call too if you haven't received the code by check-in day.
+Mel (your property manager) will send you its location and the code ahead of
+your stay. If you haven't received them by check-in day, give Mel a call — see
+[Need Help?](../help/index.md).
 
 !!! warning "Before you leave"
     Please return the key to the lockbox before you check out — see
@@ -47,8 +47,8 @@ two without needing a shop run:
 - Board games and cards (dining area sideboard)
 - Books throughout the house (please leave them for other guests)
 - Xbox, and a dock for your own Nintendo Switch (downstairs living room)
-- A baby cot and high chair (stored in one of the downstairs bedrooms) —
-  see [Bedrooms](../house/bedrooms/index.md)
+- A baby cot and high chair (stored in the
+  [Flinders bedroom](../house/bedrooms/flinders/index.md))
 
 ## Things to Bring / Don't Need to Bring
 
@@ -60,7 +60,7 @@ started:
 - Dishwasher tablets
 - Tea/coffee
 - Laundry powder
-- Coffee pods — see [Coffee Machine](../appliances/coffee-machine.md) before you buy
+- Coffee pods — the [coffee machine](../appliances/coffee-machine.md) takes Nespresso Original pods
 - Any other consumables you'll go through over a longer stay
 
 ## Important House Information

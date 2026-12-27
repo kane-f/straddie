@@ -12,7 +12,7 @@ status: review
 
 ## Overview
 
-The Main bedroom is upstairs. It has a bed for two, a walk-in robe, and its
+The Main bedroom is upstairs. It has a queen bed, a walk-in robe, and its
 own ensuite with a shower, toilet, and double vanity.
 
 It's named after **Main Beach**, the long surf beach that runs south from

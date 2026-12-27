@@ -11,7 +11,8 @@ status: review
 # Before You Leave
 
 !!! info "Checkout is 10am or earlier"
-    Please leave the house as you generally found it.
+    Please leave the house as you generally found it. No need to strip or
+    make the beds.
 
 ## Checkout Checklist
 
@@ -19,9 +20,11 @@ status: review
 - [ ] Dishes washed
 - [ ] Sign out of streaming services on TVs
 - [ ] Used towels left in the bathrooms
+- [ ] Lights, lamps, air conditioning, fans, and music turned off
 - [ ] Rubbish and recycling placed in the council bins provided
 - [ ] [BBQ](../appliances/bbq.md) cleaned — a cleaning fee applies if it's left dirty
 - [ ] Bins put out at the kerb if you're leaving on Sunday (see [Bins](#bins) below)
+- [ ] All windows closed, and the balcony, laundry, and front doors locked
 - [ ] Key returned to the lockbox — see [Before You Come → Arrival & Access](../before-you-come/index.md#arrival-access)
 
 ## Bins

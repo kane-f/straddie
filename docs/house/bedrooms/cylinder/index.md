@@ -12,8 +12,8 @@ status: review
 
 ## Overview
 
-Cylinder is downstairs, on the street side of the house. It has a bed for
-two, a built-in wardrobe, and a large window looking out over the downstairs
+Cylinder is downstairs, on the street side of the house. It has a queen
+bed, a built-in wardrobe, and a large window looking out over the downstairs
 balcony. It shares the downstairs [bathroom](../../bathroom/index.md).
 
 It's named after **Cylinder Beach**, the island's most popular swimming

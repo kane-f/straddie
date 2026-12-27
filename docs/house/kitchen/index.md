@@ -41,7 +41,8 @@ Most drawers are labelled.
 - [Microwave](../../appliances/microwave.md): Panasonic
 - [Dishwasher](../../appliances/dishwasher.md): IKEA, shines a light on the
   floor while it's running
-- [Coffee Machine](../../appliances/coffee-machine.md): Breville pod machine
+- [Coffee Machine](../../appliances/coffee-machine.md): Breville, takes
+  Nespresso Original pods
 
 ## Tips & Tricks
 

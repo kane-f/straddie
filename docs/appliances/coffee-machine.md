@@ -1,6 +1,6 @@
 ---
 title: Coffee Machine
-description: The Breville pod coffee machine.
+description: The Breville Nespresso machine, and which pods fit it.
 section: appliances
 tags: [coffee, breville, kitchen]
 last_reviewed: 2026-12-28
@@ -10,14 +10,14 @@ status: review
 
 # Coffee Machine
 
-A Breville pod coffee machine, in the [kitchen](../house/kitchen/index.md).
+A Breville Nespresso pod machine, in the [kitchen](../house/kitchen/index.md).
 
 ## Pods
 
-!!! tip "Check before you buy pods"
-    Pod systems aren't interchangeable. If you're planning to bring your
-    own, ask [Mel](../help/index.md) which type fits, or look at the machine
-    first. Please don't force a pod that doesn't fit.
+!!! tip "Buy Nespresso Original pods"
+    These are the small pods. Supermarket pods marked "Nespresso compatible"
+    also fit. **Nespresso Vertuo** and **Nescafé Dolce Gusto** pods don't, so
+    please don't force them.
 
 Bring your own pods for a longer stay, as the supplies in the house are only
 enough to get you started.

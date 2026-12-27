@@ -12,8 +12,8 @@ status: review
 
 ## Overview
 
-Frenchmans is downstairs, on the street side of the house. It has a bed for
-two, a built-in wardrobe, and windows looking towards the hill. It shares the
+Frenchmans is downstairs, on the street side of the house. It has a queen
+bed, a built-in wardrobe, and windows looking towards the hill. It shares the
 downstairs [bathroom](../../bathroom/index.md).
 
 It's named after **Frenchmans Beach**, a secluded beach that's lovely for a

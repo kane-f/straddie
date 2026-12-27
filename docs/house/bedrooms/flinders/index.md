@@ -19,6 +19,10 @@ the downstairs [bathroom](../../bathroom/index.md).
 It's named after **Flinders Beach**, a long, quiet beach near Amity Point.
 Read more in the [Island Guide](../../../island/beaches-and-swimming/index.md#flinders-beach).
 
+The **kids' cot and highchair** are stored in this room, along with the
+Christmas tree and decorations. If you use the cot or highchair, please clean
+them and pack them away afterwards.
+
 ## Technology
 
 - **Lighting:** one smart lamp
