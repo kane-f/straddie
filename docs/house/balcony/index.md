@@ -3,7 +3,7 @@ title: Balcony
 description: The deck — the best view in the house.
 section: house
 tags: [balcony, deck, outdoor]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
@@ -12,34 +12,25 @@ status: review
 
 ## Overview
 
-The house has two balconies — one upstairs and one downstairs — both
-great spots to relax and enjoy the sun. The upstairs balcony is the
-owners' favourite: relaxing on the deck, admiring the view.
-
-## Quick Start
-
-!!! tip "Take it in"
-    Grab a drink and enjoy the view from either balcony — the upstairs
-    one is what the owners love most about this house.
+There are two balconies. The **upstairs** one, off the dining room and
+lounge, has the outdoor table, the BBQ, and an ocean view. It's what the
+owners love most about the house. The **downstairs** one is by the front
+door.
 
 !!! tip "Rinse off before heading in"
-    There's a tap on the front balcony for washing the sand off your
-    feet — handy for keeping sand out of the house.
-
-## House Rules
-
-!!! warning "No smoking"
-    Please don't smoke in the house or on the decks/balcony.
+    There's a tap on the front balcony for washing the sand off your feet.
 
 ## The BBQ
 
-The Weber Family Q lives here on the balcony — see [BBQ](../../appliances/bbq.md)
-for how to use it (including a tip for cold/windy nights) and what to do
-if the gas bottle runs out.
+The Weber lives on the upstairs balcony. See [BBQ](../../appliances/bbq.md)
+for how to light it, clean it, and swap the gas bottle.
 
-## Things Guests Often Miss
+## House Rules
 
-_Pending ingestion._
+!!! warning "Please"
+    - Don't smoke in the house or on the balconies
+    - Keep noise down after 11pm
+    - Keep an eye on children, and keep chairs away from the railing
 
 ## Photos
 

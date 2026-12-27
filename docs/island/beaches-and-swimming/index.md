@@ -3,57 +3,69 @@ title: Beaches & Swimming
 description: The island's beaches, where to swim, and where to surf.
 section: island
 tags: [beaches, swimming, surfing]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/straddie-guide.md
 status: review
 ---
 
 # Beaches & Swimming
 
-## Things To Know
+## Staying Safe
 
-- Always swim between the flags at patrolled beaches like Cylinder.
-- Check surf conditions at the Point Lookout Surf Lifesaving Club.
-- Planning some 4WD beach driving? See [Things To Do](../things-to-do/index.md#4wd-beach-driving).
+!!! danger "Swim between the red and yellow flags"
+    Straddie's surf beaches have strong rips, and most of them are
+    **unpatrolled**. If there are no flags up, there are no lifeguards on
+    duty. Even patrolled beaches are only watched at certain times.
+
+- **Cylinder Beach** and **Main Beach** are the main patrolled beaches.
+- Check patrols and conditions on [Beachsafe](https://beachsafe.org.au/)
+  before you go.
+- **Caught in a rip?** Stay calm, float, and raise an arm for help.
+- **Someone in trouble?** Call **000**. Don't go in after them without
+  something that floats.
+
+Planning some 4WD beach driving? See
+[Things To Do](../things-to-do/index.md#4wd-beach-driving).
 
 ## The Beaches
 
 ### Cylinder Beach
 
-The most popular **patrolled** beach — ideal for swimming and beginner
-surfers thanks to its safe conditions. Accessible via a car park, or a
-40-minute walk from the North Gorge Walk.
-
-### Frenchmans Beach
-
-A secluded, **unpatrolled** beach near Point Lookout, ideal for a peaceful
-walk or relaxing on the shore. Swimming — including snorkelling — isn't
-recommended here due to dangerous currents and strong tides.
+The island's most popular swimming beach, and the best choice for families
+and beginner surfers. **Patrolled** in summer and holiday periods. There's a
+car park.
 
 ### Main Beach
 
-A 30km stretch, great for experienced surfers and swimmers, patrolled in
-sections. Also a popular [4WD beach](../practical/index.md#four-wheel-drive-tracks).
+A long surf beach running south from Point Lookout. It's **patrolled** at the
+northern end, near the surf club, and that's the only place to swim. The rest
+is exposed and unpatrolled, and is also a popular
+[4WD beach](../practical/index.md#four-wheel-drive-tracks), so watch for cars.
 
-### Flinders Beach
+### Frenchmans Beach
 
-A long, **unpatrolled** beach near Amity Point — great for fishing,
-swimming, and 4WD adventures. Less crowded, with a raw, natural vibe.
+A secluded, **unpatrolled** beach, good for a peaceful walk. **Don't swim or
+snorkel here**, as the currents are dangerous.
 
 ### Deadmans Beach
 
-A 600m **unpatrolled** beach with stunning rockpools, between Frenchmans
-and Deadmans. Good for a quieter swim, but exercise caution.
+An **unpatrolled** beach between Frenchmans and Cylinder. Come for the rock
+pools at low tide, keep an eye on the waves, and swim at Cylinder instead.
 
 ### Home Beach
 
-A tranquil, **unpatrolled** beach close to Point Lookout's main area,
-perfect for a relaxing dip — and a prime spot to watch the sunset.
+An **unpatrolled** beach close to Point Lookout's main area. It's best for a
+walk or the sunset. Swim at Cylinder, close by.
 
 !!! tip "Our recommendation"
-    Watch the sunset from Home Beach — a short walk from Point Lookout's
-    main area, with fewer crowds than the other beaches. Bring a blanket
-    and arrive about 30 minutes before sunset. Check tide times first.
+    Watch the sunset from Home Beach. It has fewer crowds than the other
+    beaches. Bring a blanket, arrive about 30 minutes before sunset, and
+    check the tide times first.
+
+### Flinders Beach
+
+A long, quiet, **unpatrolled** beach near Amity Point. Great for fishing,
+walking, and 4WD trips. There are no lifeguards, so swim elsewhere.
 
 ## Surfing Lessons
 

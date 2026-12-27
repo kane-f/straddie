@@ -3,58 +3,43 @@ title: BBQ
 description: The Weber Family Q on the balcony — warm-up tips, gas bottles, and cleaning expectations.
 section: appliances
 tags: [bbq, gas, weber]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md, walkthrough notes 2026-08-21
 status: review
 ---
 
 # BBQ
 
-## What It Is
+A **Weber Family Q** gas BBQ on the upstairs
+[balcony](../house/balcony/index.md).
 
-A **Weber Family Q**, available for guest use.
+## Lighting It
 
-!!! question "Correction"
-    Earlier notes had this as a swap-and-go gas BBQ downstairs at the
-    rear of the house. A walkthrough and the balcony photos confirm it's
-    actually the Weber Family Q on the balcony — this page now reflects
-    that. If there's a second BBQ downstairs as well, let us know so
-    both can be documented.
+1. Take the cover right off and **open the lid**. Never light a gas BBQ with
+   the lid closed.
+2. Turn on the gas at the bottle.
+3. Turn the burner on and press the igniter until it lights.
+4. Once it's burning, close the lid and let it heat for **15–20 minutes**.
+   Check the gauge on the front rather than lifting the lid.
 
-## Where It Is
+If it doesn't light within a few seconds, turn everything off, leave the lid
+open, and wait five minutes before trying again.
 
-On the balcony — see [Balcony](../house/balcony/index.md) for photos.
+## Turning It Off
 
-## Quick Start
-
-On cold or windy nights, the Weber can take a little longer to warm up.
-The best approach:
-
-1. Light it and leave the **lid down** while it heats.
-2. Give it roughly **15–20 minutes** to come up to temperature.
-3. Check the **temperature gauge** on the front to see where it's at.
-
-## Tips
-
-Keep the BBQ clean as you go — it's much easier than a big clean at the end.
+1. Turn off the burners, then the gas at the bottle.
+2. Let it cool completely before putting the cover back on.
 
 ## Troubleshooting
 
 | Problem | Fix |
 | --- | --- |
-| Slow to heat on a cold or windy night | Leave the lid down and give it 15–20 minutes; check the gauge rather than opening the lid to look |
-| Gas bottle empty | Swap & go from Foodworks at Point Lookout (Bob's Shop); keep the receipt — the cost can be charged back through Mel, see [Need Help?](../help/index.md) |
+| Slow to heat on a cold or windy night | Keep the lid down and allow a little longer than usual |
+| Gas bottle empty | Swap & go at Foodworks Point Lookout (Bob's Shop). Keep the receipt and send it to Mel to be reimbursed, see [Need Help?](../help/index.md) |
 
 ## Before You Leave
 
 !!! danger "Cleaning fee applies"
-    The BBQ must be cleaned before departure, or an additional cleaning fee
-    applies.
-
-## Manual
-
-_Pending ingestion — exact Weber Family Q model and manual not yet confirmed._
-
-## Photos
-
-See the Weber, covered, on the [Balcony](../house/balcony/index.md) page.
+    Please clean the BBQ before you check out, or an extra cleaning fee
+    applies. It's much easier if you brush it down after each use, while
+    it's still warm.

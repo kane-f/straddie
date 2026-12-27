@@ -3,43 +3,37 @@ title: Cylinder
 description: The Cylinder bedroom, named after Cylinder Beach.
 section: house
 tags: [bedrooms, cylinder]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
-status: draft
+status: review
 ---
 
 # Cylinder
 
 ## Overview
 
-Named after **Cylinder Beach** — the most popular patrolled beach, ideal
-for swimming and beginner surfers thanks to its safe conditions. See the
-full entry in the
-[Island Guide](../../../island/beaches-and-swimming/index.md#cylinder-beach).
+Cylinder is downstairs, on the street side of the house. It has a bed for
+two, a built-in wardrobe, and a large window looking out over the downstairs
+balcony. It shares the downstairs [bathroom](../../bathroom/index.md).
 
-!!! info "From the photos"
-    Looks like a queen bed with a street-facing window, plus a built-in
-    closet — worth confirming the exact bed size and whether there's an
-    ensuite.
+It's named after **Cylinder Beach**, the island's most popular swimming
+beach. Read more in the [Island Guide](../../../island/beaches-and-swimming/index.md#cylinder-beach).
 
 ## Technology
 
-- **Air conditioning:** yes, with a Sensibo controller — see
-  [Technology & Wi-Fi](../../../technology/index.md#air-conditioning-sensibo).
+- **Lighting:** two smart bedside lamps
+- **Sound:** a speaker for music and radio
+- **Cooling:** air conditioning
+
+See [Technology & Wi-Fi](../../../technology/index.md) for how to use them.
 
 ## Voice Commands
-
-**Climate**
 
 > "Hey Alexa, turn on the Cylinder bedroom AC"
 
 > "Hey Alexa, set the Cylinder bedroom AC to 22 degrees"
 
 > "Hey Alexa, turn off the Cylinder bedroom AC"
-
-## Things Guests Often Miss
-
-_Pending ingestion._
 
 ## Photos
 

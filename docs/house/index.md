@@ -3,26 +3,27 @@ title: House Guide
 description: Room-by-room guide to using everything in the house.
 section: house
 tags: [house]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
 
 # House Guide
 
-The Lookout Beach House is a two-storey holiday home — everything you
-saw in the Airbnb listing, set up and ready to use from the moment you
-arrive. This guide covers the house room by room; use it alongside the
-listing photos to get your bearings.
+The Lookout Beach House is a two-storey holiday home. This guide covers it
+room by room.
 
 ## House Layout
 
-- **Upstairs:** master bedroom, kitchen, and dining room
-- **Downstairs:** the other three bedrooms, downstairs living room,
-  [bathroom](bathroom/index.md), and [laundry](laundry/index.md)
-
-Both levels have their own balcony, great spots to relax and enjoy the
-sun — see [Balcony](balcony/index.md).
+- **Upstairs:** open-plan [lounge](living-upstairs/index.md),
+  [dining room](dining/index.md) and [kitchen](kitchen/index.md), the
+  [Main bedroom](bedrooms/main/index.md) with its ensuite and walk-in robe,
+  and the upstairs [balcony](balcony/index.md)
+- **Downstairs:** the front door, the
+  [downstairs lounge](living-downstairs/index.md), the Flinders, Frenchmans
+  and Cylinder [bedrooms](bedrooms/index.md), the
+  [bathroom](bathroom/index.md), a separate toilet, the
+  [laundry](laundry/index.md), and the downstairs balcony
 
 ## Location
 
@@ -31,7 +32,7 @@ sun — see [Balcony](balcony/index.md).
 - **~45 minute walk** to the centre of Point Lookout, including the
   gorge, ice-cream places, and the surf club
 
-Pick a room or area below for how-to instructions, technology, tips, and troubleshooting.
+## Rooms
 
 <div class="grid cards" markdown>
 
@@ -46,5 +47,5 @@ Pick a room or area below for how-to instructions, technology, tips, and trouble
 
 </div>
 
-For devices and appliances documented once, with room pages linking to them, see
-[Appliances](../appliances/index.md) and [Technology & Wi-Fi](../technology/index.md).
+For how things work, see [Appliances](../appliances/index.md) and
+[Technology & Wi-Fi](../technology/index.md).

@@ -3,39 +3,15 @@ title: Microwave
 description: The Panasonic microwave.
 section: appliances
 tags: [microwave, panasonic, kitchen]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: walkthrough notes 2026-08-21
-status: draft
+status: review
 ---
 
 # Microwave
 
-## What It Is
+A Panasonic microwave, in the [kitchen](../house/kitchen/index.md).
 
-A Panasonic microwave.
-
-## Where It Is
-
-Kitchen.
-
-## Quick Start
-
-_Pending ingestion — no quirks confirmed yet; standard use expected._
-
-## Tips
-
-_Pending ingestion._
-
-## Troubleshooting
-
-_Pending ingestion._
-
-## Manual
-
-**Manufacturer:** Panasonic
-**Model:** _Pending ingestion — exact model number not yet confirmed._
-**Manual:** _Pending ingestion — link once the model is confirmed._
-
-## Photos
-
-See the [Kitchen](../house/kitchen/index.md) page.
+- There's a splatter cover in the kids' plates drawer.
+- Please don't put metal or foil in it.
+- Wipe up spills while they're fresh, as they're much harder to clean later.

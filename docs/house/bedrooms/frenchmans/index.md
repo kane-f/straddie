@@ -3,43 +3,38 @@ title: Frenchmans
 description: The Frenchmans bedroom, named after Frenchmans Beach.
 section: house
 tags: [bedrooms, frenchmans]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
-status: draft
+status: review
 ---
 
 # Frenchmans
 
 ## Overview
 
-Named after **Frenchmans Beach** — a secluded, unpatrolled beach near
-Point Lookout, ideal for a peaceful walk or relaxing on the shore
-(swimming isn't recommended there due to currents). See the full entry in
-the [Island Guide](../../../island/beaches-and-swimming/index.md#frenchmans-beach).
+Frenchmans is downstairs, on the street side of the house. It has a bed for
+two, a built-in wardrobe, and windows looking towards the hill. It shares the
+downstairs [bathroom](../../bathroom/index.md).
 
-!!! info "From the photos"
-    Looks like a queen bed, built-in wardrobe, and windows over the
-    street with a glimpse of the hill behind — worth confirming the
-    exact bed size and whether there's an ensuite.
+It's named after **Frenchmans Beach**, a secluded beach that's lovely for a
+walk but not safe for swimming. Read more in the
+[Island Guide](../../../island/beaches-and-swimming/index.md#frenchmans-beach).
 
 ## Technology
 
-- **Air conditioning:** yes, with a Sensibo controller — see
-  [Technology & Wi-Fi](../../../technology/index.md#air-conditioning-sensibo).
+- **Lighting:** two smart bedside lamps
+- **Sound:** a speaker for music and radio
+- **Cooling:** air conditioning and a ceiling fan
+
+See [Technology & Wi-Fi](../../../technology/index.md) for how to use them.
 
 ## Voice Commands
-
-**Climate**
 
 > "Hey Alexa, turn on the Frenchmans bedroom AC"
 
 > "Hey Alexa, set the Frenchmans bedroom AC to 22 degrees"
 
 > "Hey Alexa, turn off the Frenchmans bedroom AC"
-
-## Things Guests Often Miss
-
-_Pending ingestion._
 
 ## Photos
 

@@ -1,44 +1,26 @@
 ---
 title: Dishwasher
-description: The IKEA dishwasher, including its floor-projection status light.
+description: The IKEA dishwasher, including the light it shines on the floor.
 section: appliances
 tags: [dishwasher, ikea, kitchen]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: walkthrough notes 2026-08-21
-status: draft
+status: review
 ---
 
 # Dishwasher
 
-## What It Is
+An IKEA dishwasher, in the [kitchen](../house/kitchen/index.md).
 
-An IKEA dishwasher.
+!!! tip "There's a light on the floor"
+    The dishwasher shines a light onto the floor in front of it while it's
+    running. That's normal, not a fault.
 
-## Where It Is
+## Good To Know
 
-Kitchen.
-
-## Quick Start
-
-!!! tip "Don't be alarmed by the light on the floor"
-    This dishwasher projects its status onto the floor in front of it —
-    if you notice a light or icon there while it's running, that's
-    normal, not a fault.
-
-## Tips
-
-_Pending ingestion — cycle guide and detergent location to be confirmed._
-
-## Troubleshooting
-
-_Pending ingestion._
-
-## Manual
-
-**Manufacturer:** IKEA
-**Model:** _Pending ingestion — exact model number not yet confirmed._
-**Manual:** _Pending ingestion — link once the model is confirmed._
-
-## Photos
-
-See the [Kitchen](../house/kitchen/index.md) page.
+- Scrape plates before loading, and check the spray arms can spin freely.
+- Bring dishwasher tablets for a longer stay. What's in the house is only
+  enough to get you started.
+- Running it during the day makes good use of the
+  [solar power](solar.md).
+- Please make sure dishes are washed before you check out.

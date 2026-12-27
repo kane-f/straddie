@@ -3,43 +3,37 @@ title: Main
 description: The Main bedroom, named after Main Beach.
 section: house
 tags: [bedrooms, main]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
-status: draft
+status: review
 ---
 
 # Main
 
 ## Overview
 
-Named after **Main Beach** — a 30km stretch great for experienced surfers
-and swimmers, patrolled in sections. See the full entry in the
-[Island Guide](../../../island/beaches-and-swimming/index.md#main-beach).
+The Main bedroom is upstairs. It has a bed for two, a walk-in robe, and its
+own ensuite with a shower, toilet, and double vanity.
 
-!!! info "From the photos"
-    Has its own ensuite (shower, toilet, double vanity) and a walk-in
-    robe — the only bedroom with either. Looks like a queen bed with a
-    wall-mounted TV; worth confirming the exact bed size and the view.
+It's named after **Main Beach**, the long surf beach that runs south from
+Point Lookout. Read more in the [Island Guide](../../../island/beaches-and-swimming/index.md#main-beach).
 
 ## Technology
 
-- **TV:** Samsung Frame TV — see [Technology & Wi-Fi](../../../technology/index.md#tv).
-- **Air conditioning:** yes, with a Sensibo controller — see
-  [Technology & Wi-Fi](../../../technology/index.md#air-conditioning-sensibo).
+- **TV:** Samsung Frame TV
+- **Sound:** a SONOS speaker
+- **Lighting:** two smart bedside lamps
+- **Cooling:** air conditioning and a ceiling fan
+
+See [Technology & Wi-Fi](../../../technology/index.md) for how to use them.
 
 ## Voice Commands
-
-**Climate**
 
 > "Hey Alexa, turn on the Main bedroom AC"
 
 > "Hey Alexa, set the Main bedroom AC to 22 degrees"
 
 > "Hey Alexa, turn off the Main bedroom AC"
-
-## Things Guests Often Miss
-
-_Pending ingestion._
 
 ## Photos
 

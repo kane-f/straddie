@@ -3,7 +3,7 @@ title: Appliances
 description: Reference pages for individual appliances — kitchen, laundry, and the balcony BBQ.
 section: appliances
 tags: [appliances]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md, walkthrough notes 2026-08-21
 status: review
 ---
@@ -23,8 +23,8 @@ status: review
 
 </div>
 
-Also in the kitchen, with no dedicated page needed: a four-slice
-toaster, a kettle, and a sandwich press.
+There's also a four-slice toaster, a kettle, and a sandwich press in the
+pantry cupboard.
 
 ## Laundry
 
@@ -51,11 +51,4 @@ toaster, a kettle, and a sandwich press.
 
 </div>
 
-!!! question "Model numbers still pending"
-    Most appliance pages here are missing the exact model number and
-    manufacturer manual — those are being tracked down. What's already
-    confirmed (how things behave, quirks, and tips) is documented now
-    rather than waiting on the model numbers.
-
-Room pages under [House Guide](../house/index.md) link here for detailed
-instructions on individual appliances, so instructions only exist in one place.
+Something not working? See [Need Help?](../help/index.md).

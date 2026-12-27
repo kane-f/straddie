@@ -3,7 +3,7 @@ title: Downstairs Living Room
 description: The downstairs lounge, home of the Xbox — TV, sound, and smart lighting.
 section: house
 tags: [living-room, downstairs, xbox]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
@@ -12,44 +12,29 @@ status: review
 
 ## Overview
 
-The downstairs lounge is set up with an Xbox for guests to use.
-
-## Quick Start
-
-!!! tip "Feel free to use"
-    The Xbox set up in the downstairs lounge is there for guests to use.
+A second lounge just inside the front door, near the three downstairs
+bedrooms. It's a good spot for kids to spread out, with an Xbox to use.
 
 ## Technology
 
-The house has smart TVs, SONOS sound, and smart lighting throughout —
-see [Technology & Wi-Fi](../../technology/index.md) for how to use them.
+- **TV:** Samsung Frame TV
+- **Sound:** a SONOS speaker
+- **Lighting:** two smart lamps, one on the console table and one floor lamp
+- **Cooling:** a ceiling fan. There's no air conditioning in this room.
 
-**Xbox** — a white Xbox, set up in this room, free for guests to use.
-It looks to be about 10 years old and is believed to be an Xbox
-One-generation console rather than the current generation.
+See [Technology & Wi-Fi](../../technology/index.md) for how to use them.
 
-**Nintendo Switch** — there's also a dock for a first-generation
-Nintendo Switch in this room.
+## Games
 
-!!! question "Needs confirmation"
-    The exact Xbox model and which games it supports haven't been
-    confirmed yet, and neither has exactly what's provided with the
-    Switch dock (console, joy-cons, games) — add them here once
-    confirmed, since guests deciding whether to bring their own games
-    will want to know. Controller and sign-in instructions are also
-    still pending for both.
+- **Xbox:** a white Xbox, free for guests to use. It's an older model rather
+  than the current generation, so the newest games may not run on it.
+- **Nintendo Switch dock:** this fits an original Nintendo Switch. If you
+  have one, bring it with your controllers and games.
 
-## Tips & Tricks
+## House Rules
 
-_Pending ingestion._
-
-## Things Guests Often Miss
-
-_Pending ingestion._
-
-## Troubleshooting
-
-_Pending ingestion._
+Please don't eat on the sofa, or sit on it in wet swimwear. It can leave
+stains.
 
 ## Photos
 

@@ -3,7 +3,7 @@ title: Kitchen
 description: What's provided in the kitchen and what to know before you cook.
 section: house
 tags: [kitchen]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
@@ -12,52 +12,48 @@ status: review
 
 ## Overview
 
-The kitchen comes with some basic supplies ready for you to use.
+The kitchen is upstairs, open to the dining room and lounge. It's set up for
+cooking proper meals, with some basic supplies to get you started.
 
-## Quick Start
+!!! danger "Fire blanket and extinguisher"
+    Both are in the tall pantry cupboard, marked with red signs on the
+    doors. The blanket hangs inside the door and the extinguisher is on a
+    shelf. Never put water on an oil or fat fire. If in doubt, get everyone
+    out and call **000**.
 
-!!! success "What's provided"
-    You'll find some basic kitchen (and bathroom) supplies in the house
-    ready to use when you arrive.
+## Where Things Are
+
+Most drawers are labelled.
+
+- **Drawers:** cutlery, utensils, plates and bowls, mugs and glasses,
+  saucepans, and frying pans
+- **Kids' drawer:** plastic plates, cups, and cutlery, plus a microwave
+  splatter cover
+- **Pantry cupboard:** wine glasses, serving bowls, baking dishes, the
+  four-slice toaster, kettle, and sandwich press
 
 ## How To Use Things
 
-Full instructions for each appliance live on their own page under
-[Appliances](../../appliances/index.md):
-
-- [Fridge](../../appliances/fridge.md) — including the hidden Beverage
-  Centre (filtered water + ice maker)
-- [Oven](../../appliances/oven.md) — NEFF, pyrolytic self-clean
-- [Cooktop](../../appliances/cooktop.md) — NEFF five-burner gas
-- [Microwave](../../appliances/microwave.md) — Panasonic
-- [Dishwasher](../../appliances/dishwasher.md) — IKEA, projects its
-  status onto the floor
-- [Coffee Machine](../../appliances/coffee-machine.md) — Breville, takes
-  Nescafé-compatible pods
-
-Also in the kitchen: a four-slice toaster, a kettle, and a sandwich press.
+- [Fridge](../../appliances/fridge.md): Samsung, with filtered water and
+  ice behind a hidden panel
+- [Oven](../../appliances/oven.md): NEFF
+- [Cooktop](../../appliances/cooktop.md): NEFF five-burner gas
+- [Microwave](../../appliances/microwave.md): Panasonic
+- [Dishwasher](../../appliances/dishwasher.md): IKEA, shines a light on the
+  floor while it's running
+- [Coffee Machine](../../appliances/coffee-machine.md): Breville pod machine
 
 ## Tips & Tricks
 
-If you love prawns, keep the shells in the freezer rather than the bin —
-see [bin day](../../before-you-leave/checkout.md#bins) for why.
-
-## Things Guests Often Miss
-
-_Pending ingestion._
-
-## Troubleshooting
-
-_Pending ingestion._
-
-## Manuals
-
-See each appliance's own page under [Appliances](../../appliances/index.md) —
-model numbers and manuals are being tracked down and will be added there.
+If you love prawns, keep the shells in the freezer rather than the bin until
+[bin day](../../before-you-leave/checkout.md#bins).
 
 ## Before You Leave
 
-- [ ] Wash any dishes prior to checkout (see the [checkout checklist](../../before-you-leave/checkout.md))
+- [ ] Wash any dishes
+- [ ] Take any food with you, opened or unopened
+
+See the full [checkout checklist](../../before-you-leave/checkout.md).
 
 ## Photos
 
@@ -70,8 +66,6 @@ model numbers and manuals are being tracked down and will be added there.
 ![Kids' plates and cutlery drawer](../../assets/images/house/kitchen/kitchen-kids-plates-and-cutlery-drawer.jpg){srcset="../../assets/images/house/kitchen/thumbs/kitchen-kids-plates-and-cutlery-drawer.jpg 480w, ../../assets/images/house/kitchen/kitchen-kids-plates-and-cutlery-drawer.jpg 1600w" sizes="200px" data-gallery="kitchen"}
 
 ![Mugs and glasses drawer](../../assets/images/house/kitchen/kitchen-mugs-and-glasses-drawer.jpg){srcset="../../assets/images/house/kitchen/thumbs/kitchen-mugs-and-glasses-drawer.jpg 480w, ../../assets/images/house/kitchen/kitchen-mugs-and-glasses-drawer.jpg 1600w" sizes="200px" data-gallery="kitchen"}
-
-![The Breville pod coffee machine](../../assets/images/house/kitchen/kitchen-nespresso-machine.jpg){srcset="../../assets/images/house/kitchen/thumbs/kitchen-nespresso-machine.jpg 480w, ../../assets/images/house/kitchen/kitchen-nespresso-machine.jpg 1600w" sizes="200px" data-gallery="kitchen"}
 
 ![Kitchen, fridge, and cooktop](../../assets/images/house/kitchen/kitchen-overview.jpg){srcset="../../assets/images/house/kitchen/thumbs/kitchen-overview.jpg 480w, ../../assets/images/house/kitchen/kitchen-overview.jpg 1600w" sizes="200px" data-gallery="kitchen"}
 

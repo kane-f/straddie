@@ -3,7 +3,7 @@ title: Before You Come
 description: What to know before you arrive — access, check-in, Wi-Fi, what's provided, and what to bring.
 section: before-you-come
 tags: [arrival, check-in, wifi, before-you-come]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
@@ -24,12 +24,8 @@ status: review
 
 **Finding the key:** the house key is kept in a lockbox at the property.
 Mel (your property manager) will send you the lockbox code ahead of
-your stay — see [Need Help?](../help/index.md) for her contact details
-if you haven't received it by check-in day.
-
-!!! question "Needs confirmation"
-    The lockbox's exact location on the property hasn't been confirmed
-    yet — add it here once confirmed (e.g. "by the front door").
+your stay. If you can't find the lockbox, give Mel a call — see [Need Help?](../help/index.md) for contact details.
+Call too if you haven't received the code by check-in day.
 
 !!! warning "Before you leave"
     Please return the key to the lockbox before you check out — see
@@ -50,7 +46,7 @@ two without needing a shop run:
 - Hair dryers
 - Board games and cards (dining area sideboard)
 - Books throughout the house (please leave them for other guests)
-- Xbox and a Nintendo Switch dock (downstairs living room)
+- Xbox, and a dock for your own Nintendo Switch (downstairs living room)
 - A baby cot and high chair (stored in one of the downstairs bedrooms) —
   see [Bedrooms](../house/bedrooms/index.md)
 
@@ -64,7 +60,7 @@ started:
 - Dishwasher tablets
 - Tea/coffee
 - Laundry powder
-- Coffee pods, if you use a pod coffee machine
+- Coffee pods — see [Coffee Machine](../appliances/coffee-machine.md) before you buy
 - Any other consumables you'll go through over a longer stay
 
 ## Important House Information
@@ -91,8 +87,9 @@ started:
 
 **Parking:** the double carport downstairs is used by another unit —
 please don't park there. Parking is available in the garage under the
-house or on the street. There's no EV charger on the island, but the
-garage does have a power point (up high) if you need to charge an EV.
+house or on the street. We don't know of a public EV charger on the
+island, but the garage has a power point (up high) you can use with your own
+portable charger.
 
 **BBQ gas bottle:** if it runs out, see [BBQ](../appliances/bbq.md).
 
@@ -101,8 +98,7 @@ garage does have a power point (up high) if you need to charge an EV.
 
 ## Wi-Fi & Internet
 
-The Wi-Fi network name and password are on the fridge in the house — not
-stored in this public repository.
+The Wi-Fi network name and password are on the fridge in the house.
 
 ## Contact Information
 

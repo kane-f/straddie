@@ -3,16 +3,12 @@ title: Photo Gallery
 description: Photos of the house and island.
 section: gallery
 tags: [gallery, photos]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: ingest/ (house photo batch, 2026-08-20; beach photos, 2026-08-19)
 status: review
 ---
 
 # Photo Gallery
-
-!!! info "More photos coming"
-    House photos are now in for every room; island photos are still
-    beach-only for now, more categories to follow.
 
 Click any photo to see it full-size, with arrows (or swipe, on
 touchscreens) to move through the rest of that section.
@@ -30,8 +26,6 @@ touchscreens) to move through the rest of that section.
 ![Kids' plates and cutlery drawer](../assets/images/house/kitchen/kitchen-kids-plates-and-cutlery-drawer.jpg){srcset="../assets/images/house/kitchen/thumbs/kitchen-kids-plates-and-cutlery-drawer.jpg 480w, ../assets/images/house/kitchen/kitchen-kids-plates-and-cutlery-drawer.jpg 1600w" sizes="200px" data-gallery="kitchen"}
 
 ![Mugs and glasses drawer](../assets/images/house/kitchen/kitchen-mugs-and-glasses-drawer.jpg){srcset="../assets/images/house/kitchen/thumbs/kitchen-mugs-and-glasses-drawer.jpg 480w, ../assets/images/house/kitchen/kitchen-mugs-and-glasses-drawer.jpg 1600w" sizes="200px" data-gallery="kitchen"}
-
-![The Nespresso machine](../assets/images/house/kitchen/kitchen-nespresso-machine.jpg){srcset="../assets/images/house/kitchen/thumbs/kitchen-nespresso-machine.jpg 480w, ../assets/images/house/kitchen/kitchen-nespresso-machine.jpg 1600w" sizes="200px" data-gallery="kitchen"}
 
 ![Kitchen, fridge, and cooktop](../assets/images/house/kitchen/kitchen-overview.jpg){srcset="../assets/images/house/kitchen/thumbs/kitchen-overview.jpg 480w, ../assets/images/house/kitchen/kitchen-overview.jpg 1600w" sizes="200px" data-gallery="kitchen"}
 
@@ -227,7 +221,3 @@ Each bedroom is named after a Point Lookout beach — see
 ![Kangaroos grazing nearby](../assets/images/gallery/island/kangaroos-grazing-on-grass.jpg){srcset="../assets/images/gallery/island/thumbs/kangaroos-grazing-on-grass.jpg 480w, ../assets/images/gallery/island/kangaroos-grazing-on-grass.jpg 1600w" sizes="200px" data-gallery="island"}
 
 </div>
-
-## Things To Do
-
-_Pending ingestion._

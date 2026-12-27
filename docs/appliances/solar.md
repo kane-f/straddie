@@ -3,30 +3,16 @@ title: Solar & Energy
 description: The house's solar system, and how to make the most of it.
 section: appliances
 tags: [solar, energy]
-last_reviewed: 2026-08-21
+last_reviewed: 2026-12-28
 source: walkthrough notes 2026-08-21
-status: draft
+status: review
 ---
 
 # Solar & Energy
 
-## What It Is
+The house has a large solar system on the roof. During the day it usually
+makes more electricity than the house uses.
 
-The house has a large solar system on the roof.
-
-## Quick Start
-
-!!! tip "Make the most of the sunshine"
-    During daylight hours the house generates a lot of excess
-    electricity — more than the house typically uses on its own. If it
-    suits your plans, running things like the
-    [washing machine](washing-machine.md), [dryer](dryer.md), or other
-    higher-energy appliances during the day makes good use of that solar
-    generation, rather than drawing from the grid later.
-
-There's no need to change your routine around this — it's just a
-handy thing to know if you're deciding when to put a load on.
-
-## Photos
-
-_Pending ingestion._
+If it suits your plans, run the [washing machine](washing-machine.md),
+[dryer](dryer.md), and [dishwasher](dishwasher.md) during daylight hours.
+There's no need to change your routine around it.

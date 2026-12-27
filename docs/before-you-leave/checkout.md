@@ -3,7 +3,7 @@ title: Before You Leave
 description: The checkout checklist — cleaning, bins, and what to do before you go.
 section: before-you-leave
 tags: [checkout, bins, before-you-leave]
-last_reviewed: 2026-08-19
+last_reviewed: 2026-12-28
 source: ingest/welcome-pack-2024.md
 status: review
 ---
@@ -24,16 +24,7 @@ status: review
 - [ ] Bins put out at the kerb if you're leaving on Sunday (see [Bins](#bins) below)
 - [ ] Key returned to the lockbox — see [Before You Come → Arrival & Access](../before-you-come/index.md#arrival-access)
 
-!!! info "PLACEHOLDER — content pending ingestion"
-    Fridges/freezers, linen, lights, air conditioning, doors/windows,
-    and security haven't been confirmed in the source guide yet — add
-    them here once confirmed rather than assuming a generic checklist.
-
 ## Bins
-
-!!! tip "Find this fast"
-    This section is deliberately easy to find — check back here if you're
-    not sure what to do with rubbish on your way out.
 
 **Put bins out:** Sunday, ready for Monday morning collection.
 
@@ -44,6 +35,6 @@ at the kerb on your way — it's a big help for Monday's collection.
 freezer and place them in the bin just before you leave (or on Sunday
 night, before collection) — trust us on this one.
 
-**Where to place rubbish/recycling:** put it in the council bins provided.
-
-**Island-specific recycling rules:** _Pending ingestion._
+**Recycling (yellow lid):** paper, cardboard, hard plastic containers, glass
+bottles and jars, and steel and aluminium cans. Put them in loose, not in
+bags. Everything else goes in the general rubbish bin.
