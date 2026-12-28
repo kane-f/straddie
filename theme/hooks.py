@@ -58,6 +58,8 @@ def on_page_content(content, page, config, files):
         return f'<details{m.group(1)} id="{slug}"><summary>{m.group(2)}</summary>'
     content = re.sub(r"<details([^>]*)>\s*<summary>(.*?)</summary>", card, content, flags=re.S)
     content = re.sub(r"<table>.*?</table>", label_cells, content, flags=re.S)
+    # "{: .tiles }" after a list lands on its last item: move it to the list.
+    content = re.sub(r'<ul>((?:(?!</?ul).)*)<li class="tiles">', r'<ul class="tiles">\1<li>', content, flags=re.S)
     # A tap anywhere on a checklist line ticks it.
     content = re.sub(r'(<li class="task-list-item">)(<input[^>]*>)(.*?)</li>',
                      r"\1<label>\2<span>\3</span></label></li>", content, flags=re.S)
