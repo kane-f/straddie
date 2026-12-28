@@ -1,0 +1,19 @@
+{% extends "main.html" %}
+{% import "icons.html" as ui %}
+{% block header %}<header><h1 class="sr">Welcome to The Lookout</h1>
+<picture><source media="(min-width:700px)" srcset="{{ 'assets/images/posters/welcome-wide.jpg' | url }}" width="1800" height="1200">
+<img class="hero" src="{{ 'assets/images/posters/welcome.jpg' | url }}" width="1080" height="1041" alt="Travel poster of Main Beach that reads: Welcome to The Lookout" fetchpriority="high"></picture></header>{% endblock %}
+{% block content %}
+<section><h2>Your stay starts here</h2>
+<p>Thanks for choosing The Lookout Beach House, on beautiful North Stradbroke Island. We’ve refreshed it with lots of love, to make a holiday house our own family wants to keep coming back to.</p>
+<div class="row facts"><p><b>From 2pm</b><br><small>Check-in</small></p><p><b>By 10am</b><br><small>Check-out</small></p></div></section>
+<section>
+{{ ui.tile('getting-here/' | url, 'ferry', 'Getting here', 'Book your ferry early in school holidays') }}
+{{ ui.tile('before-you-come/' | url, 'key', 'Check-in and parking', 'Your key, and where to leave the car') }}
+{{ ui.tile('before-you-come/#what-to-bring' | url, 'bag', 'What to bring', 'And what’s already at the house') }}
+{{ ui.tile('house/' | url, 'house', 'The house', 'Four bedrooms, two lounges, ocean views') }}
+{{ ui.tile('gallery/' | url, 'photo', 'Photos', 'The house and the island') }}
+{{ ui.tile('before-you-come/#house-rules' | url, 'check', 'House rules', 'The few things we ask') }}
+</section>
+{{ page.content }}
+{% endblock %}

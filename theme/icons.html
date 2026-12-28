@@ -1,0 +1,11 @@
+{% set paths = {
+ 'house':'M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6','island':'M12 21V10M12 10c-4-5-8-3-8 1M12 10c4-5 8-3 8 1M12 10c-1-5 2-7 5-6M4 21h16',
+ 'help':'M12 3a9 9 0 100 18 9 9 0 000-18M12 8a4 4 0 100 8 4 4 0 000-8M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6',
+ 'search':'M10.5 4a6.500 6.500 0 100 13 6.500 6.500 0 000-13M15.500 15.500L21 21','light':'M9 18h6M10 21h4M8 14a6 6 0 118 0c-1 1-1 2-1 4H9c0-2 0-3-1-4',
+ 'air':'M3 8h11a3 3 0 10-3-3M3 12h15a3 3 0 11-3 3M3 16h7a2.500 2.500 0 11-2 4','music':'M9 18V5l11-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0M20 16a3 3 0 11-6 0 3 3 0 016 0',
+ 'bag':'M5 8h14l1 13H4zM9 8V6a3 3 0 016 0v2','ferry':'M3 14h18l-3 6H6zM6 14V8h11l2 6M10 8V4h4v4','car':'M4 16v-4l2-5h12l2 5v4zM7 16v3M17 16v3M4 12h16',
+ 'wifi':'M2 9a15 15 0 0120 0M5.500 13a10 10 0 0113 0M9 16.500a5 5 0 016 0M12 20h.01','check':'M5 4h14v17H5zM9 12l2 2 4-4M9 4V2h6v2','book':'M4 4h7v16H4zM13 4h7v16h-7z',
+ 'photo':'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6M16 9h.01','key':'M14 10a4 4 0 100-.01M10.500 11.500L3 19v2h3v-2h2v-2h2l2.500-2.500','sun':'M12 8a4 4 0 100 8 4 4 0 000-8M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19',
+ 'paw':'M12 12c-3 0-5 3-5 5s2 3 5 2c3 1 5 0 5-2s-2-5-5-5M6 9v1M10 5v2M14 5v2M18 9v1'} %}
+{% macro icon(name) %}<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ paths[name] }}"/></svg>{% endmacro %}
+{% macro tile(url, name, title, text='', id='') %}<a class="tile" href="{{ url }}">{{ icon(name) }}<div><b>{{ title }}</b><small{% if id %} id="{{ id }}"{% endif %}>{{ text }}</small></div></a>{% endmacro %}

@@ -15,6 +15,8 @@ import re
 import sys
 from pathlib import Path
 
+import yaml
+
 DOCS_DIR = Path(__file__).resolve().parent.parent / "docs"
 
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
@@ -39,6 +41,18 @@ def uses_headless_template(text: str) -> bool:
     return bool(template_match) and template_match.group(1) in TEMPLATES_WITHOUT_BODY_HEADING
 
 
+def check_front_matter(path: Path, text: str, errors: list[str]) -> None:
+    # MkDocs quietly prints front matter it can't read at the top of the page.
+    match = FRONT_MATTER_RE.match(text)
+    if not match:
+        errors.append(f"{path.relative_to(DOCS_DIR)}: missing front matter")
+        return
+    try:
+        yaml.safe_load(match.group(1))
+    except yaml.YAMLError as e:
+        errors.append(f"{path.relative_to(DOCS_DIR)}: unreadable front matter ({str(e).splitlines()[0]}). Text with a colon needs quotes.")
+
+
 def check_heading(path: Path, text: str, errors: list[str]) -> None:
     if uses_headless_template(text):
         return
@@ -50,7 +64,8 @@ def check_links(path: Path, text: str, errors: list[str]) -> None:
     for match in LINK_RE.finditer(text):
         target = match.group(1)
 
-        if target.startswith(("http://", "https://", "mailto:", "tel:", "#")):
+        # theme/check_site.py checks links starting with / once the site is built.
+        if target.startswith(("http://", "https://", "mailto:", "tel:", "#", "/")):
             continue
 
         target_path = target.split("#", 1)[0]
@@ -79,6 +94,7 @@ def main() -> int:
 
     for path in files:
         text = path.read_text(encoding="utf-8")
+        check_front_matter(path, text, errors)
         check_heading(path, text, errors)
         check_links(path, text, errors)
         check_placeholders(path, text, warnings)

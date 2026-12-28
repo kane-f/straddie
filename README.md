@@ -1,9 +1,8 @@
 # The Lookout Beach House — public guide
 
 A mobile-first guide for guests planning their stay at The Lookout Beach House, Point Lookout, North
-Stradbroke Island — built with [MkDocs](https://www.mkdocs.org/) and
-[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), hosted
-as a static site on GitHub Pages.
+Stradbroke Island — built with [MkDocs](https://www.mkdocs.org/) and our own theme in `theme/`, hosted as a
+static site on GitHub Pages.
 
 It covers what guests need **before they arrive**: check-in, getting here, what
 to bring, and what the house is like. It's published at
@@ -33,7 +32,8 @@ public. Put them in the pull request instead.
 ├── tools/skills/          # Specs for the AI skills that maintain this repo
 ├── scripts/               # check_content.py — link/heading validation
 ├── ingest/                # Drop source documents here (gitignored)
-├── overrides/             # Material theme overrides (home page)
+├── theme/                 # The look of both guides (see theme/README.md)
+├── layouts/               # The welcome page's layout
 ├── .github/workflows/     # Build + deploy to GitHub Pages
 ├── mkdocs.yml
 └── requirements.txt
@@ -57,11 +57,18 @@ does:
 python scripts/check_content.py
 ```
 
-To build the static site into `site/` (matches what CI publishes):
+To build the static site into `site/` and check its links (matches what CI
+publishes):
 
 ```bash
 mkdocs build --strict
+python theme/check_site.py
 ```
+
+## The shared look
+
+`theme/` is the one design both guides use, and this repo is its home. Change it
+here, then run `scripts/sync_theme.sh` in `straddie-house` to copy it across.
 
 ## Content workflow
 
