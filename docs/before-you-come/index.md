@@ -31,7 +31,10 @@ point (up high) you can use with your own portable charger.
 
 ## What's Provided
 
-There are enough basic kitchen and bathroom supplies for a night or two.
+There are enough basic kitchen and bathroom supplies for a night or two. The
+house isn't serviced during your stay, so you'll need to replace anything that
+runs out.
+
 You'll also find:
 
 - Wi-Fi, with the details on the fridge
@@ -58,10 +61,14 @@ Shops are limited, but Woolworths delivers if you book ahead.
 
 - Please don't host parties or events
 - Only registered guests may stay overnight
+- No pets
 - Don't smoke in the house or on the balconies
 - Keep noise down after 11pm
 - Don't eat in the bedrooms or on the sofas
 - Don't sit on the sofas in wet swimwear
+- Please don't unplug anything that's already plugged in, as it can stop the
+  Wi-Fi, lights, or music working
 - Any damage is paid for out of the security deposit
 
-The BBQ needs to be cleaned before you leave, or a cleaning fee applies.
+The BBQ needs to be cleaned before you leave, or a $50 cleaning fee applies.
+There's also a fee for lost keys.
