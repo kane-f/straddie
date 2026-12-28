@@ -1,115 +1,32 @@
 site_name: The Lookout Beach House
 site_description: Plan your stay at The Lookout Beach House, Point Lookout, North Stradbroke Island.
 site_url: https://straddie.link/
-repo_url: https://github.com/kane-f/straddie
-repo_name: kane-f/straddie
-edit_uri: edit/main/docs/
-
-docs_dir: docs
-site_dir: site
 
 theme:
-  name: material
-  custom_dir: overrides
-  language: en
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: teal
-      accent: amber
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: teal
-      accent: amber
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
-  features:
-    - navigation.instant
-    - navigation.tabs
-    - navigation.tabs.sticky
-    - navigation.top
-    - navigation.tracking
-    - navigation.indexes
-    - navigation.footer
-    - search.suggest
-    - search.highlight
-    - search.share
-    - content.tabs.link
-    - content.code.copy
-    - content.action.edit
-    - toc.follow
-  icon:
-    repo: fontawesome/brands/github
-
-plugins:
-  - search:
-      lang: en
-  - tags
-  - git-revision-date-localized:
-      enable_creation_date: false
-      fallback_to_build_date: true
-  - glightbox:
-      # Each photo-grid image's markdown `src` is the full-size photo (this
-      # is what glightbox opens in the lightbox), with a `srcset`/`sizes`
-      # attribute so the browser actually displays the small thumbnail in
-      # the grid tile. `data-gallery` groups images into carousels — see
-      # extra.css and the room/gallery pages. auto_caption uses each
-      # image's alt text as the caption so we don't have to repeat it.
-      auto_caption: true
-      caption_position: bottom
-      loop: true
-  - minify:
-      minify_html: true
+  name: null
+  custom_dir: theme
+  static_templates: [404.html]
+hooks: [theme/hooks.py]
+plugins: []
 
 markdown_extensions:
-  - abbr
   - admonition
   - attr_list
-  - def_list
-  - footnotes
   - md_in_html
   - tables
-  - toc:
-      permalink: true
-  - pymdownx.betterem
-  - pymdownx.caret
+  - toc
   - pymdownx.details
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.highlight
-  - pymdownx.inlinehilite
-  - pymdownx.keys
-  - pymdownx.mark
-  - pymdownx.smartsymbols
-  - pymdownx.snippets
-  - pymdownx.superfences
-  - pymdownx.tabbed:
-      alternate_style: true
-  - pymdownx.tasklist:
-      custom_checkbox: true
-  - pymdownx.tilde
-
-# The ?v= query string is manual cache-busting: unlike mkdocs-material's
-# own bundled CSS/JS (served under content-hashed filenames), this file
-# is served under a stable URL with no cache-busting of its own — a
-# browser (or CDN) that already cached an older copy has no reason to
-# re-fetch it just because we deployed new HTML that expects new rules
-# in it. That mismatch (new markup, stale styling) can look like content
-# is missing or broken. Bump this number whenever extra.css changes.
-extra_css:
-  - stylesheets/extra.css?v=5
 
 extra:
-  generator: false
+  tabs:
+    - {name: Welcome, icon: sun, url: ""}
+    - {name: Getting here, icon: ferry, url: getting-here/}
+    - {name: Check-in, icon: key, url: before-you-come/}
+    - {name: The house, icon: house, url: house/, match: [/house/, /gallery/]}
 
 nav:
-  - Home: index.md
-  - Before You Come: before-you-come/index.md
-  - Getting Here: getting-here/index.md
-  - The House: house/index.md
-  - Photo Gallery: gallery/index.md
+  - Welcome: index.md
+  - Getting here: getting-here/index.md
+  - Before you come: before-you-come/index.md
+  - The house: house/index.md
+  - Photos: gallery/index.md

@@ -1,0 +1,44 @@
+{% import "icons.html" as ui %}
+{%- set m = page.meta if page else {} -%}
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{% if page and page.is_homepage %}{{ config.site_name }}{% elif page %}{{ page.title }} · {{ config.site_name }}{% else %}Page not found · {{ config.site_name }}{% endif %}</title>
+<meta name="description" content="{{ m.description or config.site_description }}">
+<meta name="theme-color" content="#0e3448">
+{% if config.extra.private %}<meta name="robots" content="noindex">{% elif page %}<link rel="canonical" href="{{ page.canonical_url }}">
+<meta property="og:title" content="{{ page.title if not page.is_homepage else config.site_name }}">
+<meta property="og:description" content="{{ m.description or config.site_description }}">
+<meta property="og:image" content="{{ config.site_url }}assets/images/posters/welcome-wide.jpg">{% endif %}
+<link rel="icon" href="{{ 'favicon.svg' | url }}" type="image/svg+xml">
+<link rel="preload" href="{{ 'fonts/barlow-condensed-900-italic.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ 'lookout.css' | asset | url }}">
+{% for css in config.extra_css %}<link rel="stylesheet" href="{{ css | asset | url }}">
+{% endfor %}</head>
+<body data-base="{{ base_url }}"{% if m.body %} class="{{ m.body }}"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+{% block header %}
+<header class="{{ 'photo' if m.image else 'burst' }}">
+{% if m.image %}<img src="{{ m.image | url }}" alt="" fetchpriority="high">{% endif %}
+{% if m.back %}<a class="back" href="{{ (m.back.url or '.') | url }}">{{ m.back.name }}</a>{% endif %}
+<h1>{% block title %}{{ page.title }}{% endblock %}</h1>
+</header>
+{% if m.band %}<p class="band" style="background:{{ m.color or '#ffd79a' }}{% if m.light %};color:#fff{% endif %}">{{ m.band }}</p>{% endif %}
+{% endblock %}
+<main id="main"{% block mainattrs %}{% endblock %}>
+{% block content %}{{ page.content }}{% endblock %}
+</main>
+<nav id="tabs" aria-label="Main">
+{% for t in config.extra.tabs %}{% set here = page and ((t.url == '' and page.is_homepage) or (t.match or [t.url]) | select('ne', '') | select('in', '/' ~ page.url) | list) %}<a href="{{ (t.url or '.') | url }}"{% if here %} aria-current="page"{% endif %}>{{ ui.icon(t.icon) }}<span>{{ t.name }}</span></a>
+{% endfor %}{% if config.extra.search %}<button type="button" id="search-open">{{ ui.icon('search') }}<span>Search</span></button>{% endif %}
+</nav>
+{% if config.extra.search %}<dialog id="search" aria-label="Search the guide">
+<form method="dialog"><input id="q" type="search" placeholder="Try &quot;coffee&quot; or &quot;bins&quot;" aria-label="Search the guide" autocomplete="off"><button>Close</button></form>
+<div id="found" aria-live="polite"></div></dialog>{% endif %}
+<div id="msg" role="status" aria-live="polite"></div>
+<script src="{{ 'site.js' | asset | url }}" defer></script>
+{% for js in config.extra_javascript %}<script src="{{ js.path if js.path else js | string | asset | url }}" defer></script>
+{% endfor %}</body>
+</html>
