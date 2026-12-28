@@ -38,9 +38,9 @@ lounge has a ceiling fan.
 
 ## Location
 
-- **~5 minute walk** to the beach, the pub, and the bowls club
+- **~5 minute walk** to the beach, the pub, the bowls club, and a coffee
+  shop
 - **~15 minute walk** to the shops
-- **~45 minute walk** to the centre of Point Lookout, including the gorge,
-  ice-cream places, and the surf club
+- **~45 minute walk** to the gorge, ice cream, and the surf club
 
 See the [photos](../gallery/index.md) for a look around.
