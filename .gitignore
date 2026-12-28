@@ -37,6 +37,7 @@ secrets.*
 # deliverable.
 /plaques/output/swatches.png
 
-# Downstairs TV posters: the QR code and caption hold the guest Wi-Fi
-# password. Regenerate with tv-posters/make_tv_posters.py.
+# TV posters: the QR code and caption hold the guest Wi-Fi password. Make them
+# with tv-posters/make_tv_posters.py. The first folder is where they used to go.
 /tv-posters/downstairs-lounge/
+/tv-posters/output/

@@ -2,11 +2,9 @@
 """Turn the posters in originals/ into Frame TV pictures (3840x2160), one set per TV.
 
 Each picture is a poster with a blue panel on the right holding two QR codes:
-  upstairs-lounge/    house guide + room controls
-  main-beach/         house guide + room controls
-  downstairs-lounge/  join the Wi-Fi + room controls
+join the Wi-Fi on top, and below it the house guide's page for the TV's own room.
 
-The downstairs set shows the guest Wi-Fi password, so it is git-ignored: this
+Every picture shows the guest Wi-Fi password, so output/ is git-ignored: this
 repo is public. Never commit it.
 
 Needs: pip install pillow numpy segno opencv-python-headless; macOS for the fonts.
@@ -24,8 +22,8 @@ W, H = 3840, 2160
 CREAM, RED = (253, 240, 208), (200, 28, 20)
 SSID = "beachhouse"
 GUIDE = "https://stay.straddie.link/"
-ROOMS = "https://rooms.straddie.link/"
-SETS = ("upstairs-lounge", "main-beach", "downstairs-lounge")
+# Each TV's room in the guide. The names on the left are the TVs' folders on fozzie.
+SETS = {"upstairs-lounge": "house/living-upstairs/", "main-beach": "house/bedrooms/main/", "downstairs-lounge": "house/living-downstairs/"}
 FUTURA = "/System/Library/Fonts/Supplemental/Futura.ttc"
 CODE_Y = (720, 1735)
 
@@ -83,17 +81,13 @@ def panel(im, aw, name, password):
     def caption(text, y, size=54):
         d.text((c, y), text, font=font(size, "Medium"), fill=CREAM, anchor="mm")
 
-    if name == "downstairs-lounge":
-        slanted("JOIN THE", 128, 180, 10); slanted("WI-FI", 150, 345, 10)
-        top = wifi_text(password); caption(SSID, 1008, 50); caption(f"Password: {password}", 1062, 40)
-    else:
-        slanted("HOUSE", 140, 180, 10); slanted("GUIDE", 140, 345, 10)
-        top = GUIDE; caption("stay.straddie.link", 1030)
-    code(top, CODE_Y[0])
+    wifi, guide = wifi_text(password), GUIDE + SETS[name]
+    slanted("JOIN THE", 128, 180, 10); slanted("WI-FI", 150, 345, 10)
+    code(wifi, CODE_Y[0]); caption(SSID, 1008, 50); caption(f"Password: {password}", 1062, 40)
     d.polygon([(c - 200, 1118), (c + 215, 1088), (c + 205, 1099), (c - 190, 1130)], fill=CREAM)
-    slanted("ROOM", 112, 1235, 9); slanted("CONTROLS", 112, 1375, 9)
-    code(ROOMS + name, CODE_Y[1]); caption("rooms.straddie.link", 2045)
-    return top, ROOMS + name
+    slanted("ROOM", 132, 1230, 10); slanted("GUIDE", 132, 1385, 10)
+    code(guide, CODE_Y[1]); caption("stay.straddie.link", 2045)
+    return wifi, guide
 
 
 def make(job):
@@ -101,7 +95,7 @@ def make(job):
     art = Image.open(src).convert("RGB"); art = art.resize((round(art.width * H / art.height), H), Image.LANCZOS)
     paper = tuple(int(v) for v in np.median(np.asarray(art)[300:1800, -22:-8].reshape(-1, 3), axis=0))
     im = Image.new("RGB", (W, H), paper); texts = panel(im, art.width, name, password); im.paste(art, (0, 0))
-    out = HERE / name / src.name; out.parent.mkdir(exist_ok=True); im.save(out, quality=90, subsampling=0)
+    out = HERE / "output" / name / src.name; out.parent.mkdir(parents=True, exist_ok=True); im.save(out, quality=90, subsampling=0)
     a = cv2.imread(str(out)); bad = []
     for k in (1, .5, .33):
         b = cv2.resize(a, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
@@ -113,14 +107,12 @@ def make(job):
 
 
 if __name__ == "__main__":
-    sets = sys.argv[1:] or SETS
+    sets = sys.argv[1:] or list(SETS)
     if set(sets) - set(SETS):
         raise SystemExit(f"sets are: {', '.join(SETS)}")
-    pw = ""
-    if "downstairs-lounge" in sets:
-        pw = os.environ.get("WIFI_PASSWORD") or (getpass.getpass("Guest Wi-Fi password: ") if sys.stdin.isatty() else "")
-        if not pw:
-            raise SystemExit("set WIFI_PASSWORD to make the downstairs set")
+    pw = os.environ.get("WIFI_PASSWORD") or (getpass.getpass("Guest Wi-Fi password: ") if sys.stdin.isatty() else "")
+    if not pw:
+        raise SystemExit("set WIFI_PASSWORD")
     jobs = [(p, s, pw) for s in sets for p in sorted((HERE / "originals").glob("*.jpg"))]
     with Pool(4) as pool:
         results = pool.map(make, jobs, chunksize=1)
