@@ -76,7 +76,7 @@ rooms:
     color_name: Driftwood
 
   - slug: bedroom-main
-    name: Main
+    name: Main Beach
     kicker: Bedroom
     url: house/bedrooms/main/
     background: docs/assets/images/house/bedrooms/main/main-bedroom-bed-and-hallway.jpg
