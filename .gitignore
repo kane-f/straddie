@@ -33,10 +33,6 @@ secrets.*
 /plaques/wifi.local.yml
 /plaques/output/wifi.png
 
-# Palette review sheet from plaques/swatches.py — a working file, not a
-# deliverable.
-/plaques/output/swatches.png
-
 # TV posters: the QR code and caption hold the guest Wi-Fi password. Make them
 # with tv-posters/make_tv_posters.py. The first folder is where they used to go.
 /tv-posters/downstairs-lounge/

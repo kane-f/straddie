@@ -1,108 +1,22 @@
-# Registry of room door plaques.
+# The room plaques, one 5x7" print each.
 #
-# Each entry describes one 5x7" plaque: what it's called, which page it
-# links to (via QR code), and which photo to use as the background.
-#
-# `url` is a path relative to `HOUSE_GUIDE_URL` in generate.py — the generator
-# builds the full QR link from the two, so this file never needs the
-# domain hardcoded in it.
-#
-# `background` is a path relative to the repo root. The images below are
-# reused from the existing room galleries as placeholders — swap in a
-# dedicated vertical shot per room whenever one is available (see
-# plaques/README.md for the crop the template expects).
-#
-# `kicker` is optional small-caps text shown above the room name (used
-# for the bedrooms, which are named after beaches, and for the two
-# living rooms, which share a name and are told apart by floor).
-#
-# `color` / `color_name` are drawn from the house's official "Coastal
-# Colour Palette" moodboard (sourced via ingest/, not committed — see
-# plaques/DESIGN-SYSTEM.md for the full named palette and the mapping
-# rationale). The generator picks legible ink (white or dark teal) and an
-# accent shade automatically per colour, computed from contrast, so no
-# per-room text-colour choice is needed here.
+#   title: the lines of the big red title. Use the room's name in the house guide.
+#   url: the room's page on the house guide. The QR code is HOUSE_GUIDE_URL + this.
+#   original: the room's photo, from the repo root. touch_up.py makes the plaque's
+#     version of it, in photos/.
+#   color: the room's colour in the house guide (data/rooms.yml in straddie-house).
+#   scan_for: what the page gives you. Only name controls that room has: the downstairs
+#     lounge and Flinders have no air conditioning.
 
 rooms:
-  - slug: kitchen
-    name: Kitchen
-    url: house/kitchen/
-    background: docs/assets/images/house/kitchen/kitchen-island-and-cooktop.jpg
-    color: "#B3D6CE"
-    color_name: Sea Glass
-
-  - slug: dining
-    name: Dining Room
-    url: house/dining/
-    background: docs/assets/images/house/dining/dining-table-and-living-area.jpg
-    color: "#F2A461"
-    color_name: Sunset Clay
-
-  - slug: living-upstairs
-    name: Living Room
-    kicker: Upstairs
-    url: house/living-upstairs/
-    background: docs/assets/images/house/living-upstairs/upstairs-lounge-sofa-and-ocean-view.jpg
-    color: "#BFD8EE"
-    color_name: Coastal Sky
-
-  - slug: living-downstairs
-    name: Living Room
-    kicker: Downstairs
-    url: house/living-downstairs/
-    background: docs/assets/images/house/living-downstairs/downstairs-lounge-tv-and-sofa.jpg
-    color: "#7FA17F"
-    color_name: Light Forest Green
-
-  - slug: balcony
-    name: Balcony
-    url: house/balcony/
-    background: docs/assets/images/house/balcony/balcony-sunset-view.jpg
-    color: "#E07A3A"
-    color_name: Sunset Ochre
-
-  - slug: bathroom
-    name: Bathroom
-    url: house/bathroom/
-    background: docs/assets/images/house/bathroom/bathroom-vanity-and-bathtub.jpg
-    color: "#D6E7E0"
-    color_name: Sea Foam
-
-  - slug: laundry
-    name: Laundry
-    url: house/laundry/
-    background: docs/assets/images/house/laundry/laundry-washer-dryer-and-sink.jpg
-    color: "#DCC8AD"
-    color_name: Driftwood
-
-  - slug: bedroom-main
-    name: Main Beach
-    kicker: Bedroom
-    url: house/bedrooms/main/
-    background: docs/assets/images/house/bedrooms/main/main-bedroom-bed-and-hallway.jpg
-    color: "#26507A"
-    color_name: Deep Cornflour Blue
-
-  - slug: bedroom-flinders
-    name: Flinders Beach
-    kicker: Bedroom
-    url: house/bedrooms/flinders/
-    background: docs/assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg
-    color: "#C9E3E6"
-    color_name: Tide Pool
-
-  - slug: bedroom-frenchmans
-    name: Frenchmans Beach
-    kicker: Bedroom
-    url: house/bedrooms/frenchmans/
-    background: docs/assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-wardrobe.jpg
-    color: "#D9E2CC"
-    color_name: Dune Grass
-
-  - slug: bedroom-cylinder
-    name: Cylinder Beach
-    kicker: Bedroom
-    url: house/bedrooms/cylinder/
-    background: docs/assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-closet.jpg
-    color: "#FFD79A"
-    color_name: Sunlit Glow
+  - {slug: kitchen, title: [Kitchen], url: house/kitchen/, color: "#B3D6CE", scan_for: "Air conditioning and kitchen how-tos", original: docs/assets/images/house/kitchen/kitchen-island-and-cooktop.jpg}
+  - {slug: dining, title: [Dining room], url: house/dining/, color: "#F2A461", scan_for: "Lights, air conditioning, and music", original: docs/assets/images/house/dining/dining-table-and-living-area.jpg}
+  - {slug: living-upstairs, title: [Upstairs, lounge], url: house/living-upstairs/, color: "#BFD8EE", scan_for: "Lights, air conditioning, and music", original: docs/assets/images/house/living-upstairs/upstairs-lounge-sofa-and-ocean-view.jpg}
+  - {slug: living-downstairs, title: [Downstairs, lounge], url: house/living-downstairs/, color: "#7FA17F", scan_for: "Lights, TV, and music", original: docs/assets/images/house/living-downstairs/downstairs-lounge-tv-and-sofa.jpg}
+  - {slug: balcony, title: [Upstairs, balcony], url: house/balcony/, color: "#E07A3A", scan_for: BBQ how-tos, original: docs/assets/images/house/balcony/balcony-sunset-view.jpg}
+  - {slug: bathroom, title: [Bathroom], url: house/bathroom/, color: "#D6E7E0", scan_for: Bathroom tips, original: docs/assets/images/house/bathroom/bathroom-bathtub-under-window.jpg}
+  - {slug: laundry, title: [Laundry], url: house/laundry/, color: "#DCC8AD", scan_for: Washer and dryer how-tos, original: docs/assets/images/house/laundry/laundry-washer-dryer-and-sink.jpg}
+  - {slug: bedroom-main, title: [Main Beach, bedroom], url: house/bedrooms/main/, color: "#26507A", scan_for: "Lights, air conditioning, and music", original: docs/assets/images/house/bedrooms/main/main-bedroom-bed-and-hallway.jpg}
+  - {slug: bedroom-flinders, title: [Flinders Beach, bedroom], url: house/bedrooms/flinders/, color: "#C9E3E6", scan_for: "Lights and music", original: docs/assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg}
+  - {slug: bedroom-frenchmans, title: [Frenchmans Beach, bedroom], url: house/bedrooms/frenchmans/, color: "#D9E2CC", scan_for: "Lights, air conditioning, and music", original: docs/assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-windows.jpg}
+  - {slug: bedroom-cylinder, title: [Cylinder Beach, bedroom], url: house/bedrooms/cylinder/, color: "#FFD79A", scan_for: "Lights, air conditioning, and music", original: docs/assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-balcony-window.jpg}

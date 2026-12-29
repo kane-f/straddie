@@ -1,313 +1,133 @@
 #!/usr/bin/env python3
-"""Generate 5x7" room-door plaques: a background photo, the room name, and
-a QR code linking to that room's page in the guest guide.
+"""Make the 5x7" room plaques, in the same poster style as the guest guides.
 
 Usage:
     python3 plaques/generate.py --all
     python3 plaques/generate.py kitchen bedroom-main
     python3 plaques/generate.py --wifi
+    python3 plaques/generate.py --list
 
-Run `python3 plaques/generate.py --list` to see available room slugs.
-See plaques/README.md for the design system and print instructions.
+Google Chrome draws each plaque from HTML, with the fonts and colours in theme/.
+See plaques/README.md for the design and how to print.
 """
 
 from __future__ import annotations
 
 import argparse
+import base64
+import html
 import re
+import subprocess
 import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import qrcode
 import yaml
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PLAQUES_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = PLAQUES_DIR / "output"
+FONTS = REPO_ROOT / "theme/fonts"
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-# 5x7" at 300 DPI — print resolution for a photo-lab 5x7 print.
+# 5x7" at 300 DPI: the size a photo lab prints from.
 PAGE_W, PAGE_H = 1500, 2100
-
-# Brand palette — matches docs/stylesheets/extra.css / mkdocs.yml theme.
-TEAL = (11, 61, 63)
-AMBER = (244, 199, 107)
-WHITE = (255, 255, 255)
-AMBER_DEEP = (121, 71, 21)   # accent on pale (sand/foam) cards — AMBER is too washed out there
-
-# The Wi-Fi plaque isn't a room, so it gets its own colour rather than one
-# from rooms.yml — the deepest, earthiest tone in the official Coastal
-# Colour Palette, see plaques/DESIGN-SYSTEM.md.
-WIFI_COLOR = (239, 184, 139)     # Outback Earth — #EFB88B
-WIFI_COLOR_NAME = "Outback Earth"
-
-HOUSE_NAME = "THE LOOKOUT BEACH HOUSE"
-
-FONT_DIR = Path("/System/Library/Fonts/Supplemental")
-FONT_SERIF = FONT_DIR / "Didot.ttc"          # room name — index 0 = Regular
-FONT_SANS = FONT_DIR / "Futura.ttc"          # labels — index 0 = Medium, 2 = Bold
-
-# --- Layout ---------------------------------------------------------------
-# The whole card sits on a solid teal ground, inside one amber frame line
-# that everything else — photo, name, QR — is drawn inside of, so nothing
-# can ever cross it. Content stacks top to bottom: house label, then a
-# rounded-corner photo, then a footer (kicker / name / rule / subtitle /
-# QR) using fixed-height "slots" so the layout is the same shape whether
-# or not a given room has a kicker.
-
-FRAME_MARGIN = 60   # frame line inset from the page edge
-FRAME_PAD = 30       # gap between the frame line and all content
-CONTENT_LEFT = FRAME_MARGIN + FRAME_PAD
-CONTENT_RIGHT = PAGE_W - FRAME_MARGIN - FRAME_PAD
-CONTENT_TOP = FRAME_MARGIN + FRAME_PAD
-CONTENT_BOTTOM = PAGE_H - FRAME_MARGIN - FRAME_PAD
-CONTENT_WIDTH = CONTENT_RIGHT - CONTENT_LEFT
-
-HEADER_H = 100        # house label + its rule
-PHOTO_RADIUS = 26
-PHOTO_FOOTER_GAP = 44
-
-KICKER_SLOT = 64
-NAME_SLOT = 190
-RULE_GAP_BEFORE = 22
-RULE_W = 3
-RULE_GAP_AFTER = 26
-INFO_CARD_H = 220     # Wi-Fi plaque's SSID/password card
-INFO_GAP_AFTER = 30
-SUBTITLE_SLOT = 50
-GAP_BEFORE_QR = 30
-QR_SIZE = 300
-QR_PAD = 30
-QR_CARD = QR_SIZE + QR_PAD * 2
-
-
-def hex_to_rgb(hex_color: str) -> tuple:
-    hex_color = hex_color.lstrip("#")
-    return tuple(int(hex_color[i : i + 2], 16) for i in (0, 2, 4))
-
-
-def _relative_luminance(rgb: tuple) -> float:
-    def channel(c):
-        c = c / 255
-        return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
-
-    r, g, b = rgb
-    return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b)
-
-
-def contrast_ratio(rgb_a: tuple, rgb_b: tuple) -> float:
-    la, lb = _relative_luminance(rgb_a) + 0.05, _relative_luminance(rgb_b) + 0.05
-    return max(la, lb) / min(la, lb)
-
-
-def ink_and_accent(card_color: tuple) -> tuple:
-    """Pick legible ink (name/subtitle) and accent (rule/kicker/frame)
-    colours for a given card background: white ink + bright amber on a
-    dark card, or dark-teal ink + deep amber on a pale one — whichever
-    pairing contrasts better against this particular colour."""
-    if contrast_ratio(card_color, WHITE) >= contrast_ratio(card_color, TEAL):
-        return WHITE, AMBER
-    return TEAL, AMBER_DEEP
-
-
-def load_font(path: Path, size: int, index: int = 0) -> ImageFont.FreeTypeFont:
-    if not path.exists():
-        sys.exit(
-            f"Font not found: {path}\n"
-            "This generator uses macOS system fonts (Didot, Futura). "
-            "Edit FONT_SERIF/FONT_SANS in plaques/generate.py to point at "
-            "substitutes if you're not running this on a Mac."
-        )
-    return ImageFont.truetype(str(path), size, index=index)
-
 
 # Room plaques open the house guide, a separate private site (straddie-house).
 HOUSE_GUIDE_URL = "https://stay.straddie.link"
 
+CSS = """
+*{box-sizing:border-box;margin:0}
+:root{--paper:#fdf0d0;--card:#fff8e6;--ink:#0e3448;--blue:#08628e;--blue2:#0f719d;--red:#b91c14}
+body{width:1500px;height:2100px;background:var(--paper);color:var(--ink);font:700 46px/1.35 "Nunito Sans";overflow:hidden;-webkit-print-color-adjust:exact}
+.poster{position:absolute;inset:84px;border-radius:44px;overflow:hidden;background:var(--blue)}
+.photo{position:absolute;inset:0 0 auto;height:1120px;background:var(--ink)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#0e344855)}
+h1{position:absolute;z-index:2;left:60px;bottom:calc(100% - 1120px + 62px);font:italic 900 200px/.92 "Barlow Condensed";text-transform:uppercase;color:var(--red);transform:rotate(-4deg);transform-origin:0 100%;white-space:nowrap;
+paint-order:stroke fill;-webkit-text-stroke:26px var(--paper);text-shadow:SHADOW}
+.band{position:absolute;left:0;right:0;top:1120px;height:120px;display:flex;align-items:center;justify-content:center;font-size:44px;letter-spacing:.01em}
+.burst{position:absolute;inset:1240px 0 0;display:flex;align-items:center;gap:64px;padding:0 66px;color:var(--paper);background:repeating-conic-gradient(from 0deg at 50% 130%,var(--blue) 0 9deg,var(--blue2) 9deg 18deg)}
+.qr{flex:none;width:530px;height:530px;padding:42px;border-radius:36px;background:var(--card);box-shadow:12px 14px 0 #063e5c}
+.qr svg{display:block;width:100%;height:100%}
+.script{font:400 118px/1 Yellowtail;transform:rotate(-4deg);transform-origin:0 100%;margin-bottom:26px;word-spacing:.12em;white-space:nowrap}
+.what{font-size:54px;line-height:1.22;font-weight:800}
+.small{font-size:36px;font-weight:600;margin-top:26px}
+.info{margin-bottom:22px;font-size:54px;line-height:1.15;font-weight:800;overflow-wrap:anywhere}.info small{display:block;font-size:34px;font-weight:600}
+"""
 
-def fit_cover(im: Image.Image, w: int, h: int) -> Image.Image:
-    """Resize+crop im to exactly w x h, cropping the longer dimension."""
-    im = im.convert("RGB")
-    src_ratio = im.width / im.height
-    dst_ratio = w / h
-    if src_ratio > dst_ratio:
-        new_h = h
-        new_w = round(h * src_ratio)
-    else:
-        new_w = w
-        new_h = round(w / src_ratio)
-    im = im.resize((new_w, new_h), Image.LANCZOS)
-    left = (new_w - w) // 2
-    top = (new_h - h) // 2
-    return im.crop((left, top, left + w, top + h))
+CSS = CSS.replace("SHADOW", ",".join(f"{i * .8:.1f}px {i}px var(--paper)" for i in range(1, 25)))
 
 
-def rounded_mask(size: tuple, radius: int) -> Image.Image:
-    mask = Image.new("L", size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle(
-        [(0, 0), (size[0] - 1, size[1] - 1)], radius=radius, fill=255
+def font_css() -> str:
+    faces = [
+        ("Barlow Condensed", "italic", "900", "barlow-condensed-900-italic"),
+        ("Nunito Sans", "normal", "400 800", "nunito-sans"),
+        ("Yellowtail", "normal", "400", "yellowtail"),
+    ]
+    return "".join(
+        f'@font-face{{font-family:"{family}";font-style:{style};font-weight:{weight};'
+        f"src:url(data:font/woff2;base64,{base64.b64encode((FONTS / f'{name}.woff2').read_bytes()).decode()})}}"
+        for family, style, weight, name in faces
     )
-    return mask
 
 
-def tracked_text_width(draw, text, font, tracking):
-    if not text:
-        return 0
-    widths = [draw.textlength(ch, font=font) for ch in text]
-    return sum(widths) + tracking * (len(text) - 1)
-
-
-def draw_tracked_text(draw, center_x, y, text, font, fill, tracking=0):
-    """Draw text horizontally centered on center_x, vertically centered on y,
-    with `tracking` extra pixels between letters (Pillow has no letter-spacing)."""
-    total_w = tracked_text_width(draw, text, font, tracking)
-    x = center_x - total_w / 2
-    for ch in text:
-        draw.text((x, y), ch, font=font, fill=fill, anchor="lm")
-        x += draw.textlength(ch, font=font) + tracking
-
-
-def fit_font(draw, text, font_path, index, start_size, max_width, min_size=60):
-    size = start_size
-    font = load_font(font_path, size, index=index)
-    while tracked_text_width(draw, text, font, 0) > max_width and size > min_size:
-        size -= 6
-        font = load_font(font_path, size, index=index)
-    return font
-
-
-def make_qr_image(data: str, module_color=TEAL) -> Image.Image:
-    qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=2, box_size=10)
-    qr.add_data(data)
+def qr_svg(text: str) -> str:
+    qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0)
+    qr.add_data(text)
     qr.make(fit=True)
-    return qr.make_image(fill_color=module_color, back_color=WHITE).convert("RGB")
+    rows = qr.get_matrix()
+    path = "".join(f"M{x} {y}h1v1h-1z" for y, row in enumerate(rows) for x, on in enumerate(row) if on)
+    n = len(rows)
+    return f'<svg viewBox="0 0 {n} {n}" shape-rendering="crispEdges"><path fill="#0e3448" d="{path}"/></svg>'
 
 
-def paste_qr_card(canvas: Image.Image, qr_data: str, center_x: int, top_y: int):
-    card_size = QR_CARD
-    card = Image.new("RGBA", (card_size, card_size), WHITE + (255,))
-    card.putalpha(rounded_mask((card_size, card_size), radius=22))
-
-    qr_img = make_qr_image(qr_data).resize((QR_SIZE, QR_SIZE), Image.NEAREST)
-    card.paste(qr_img, (QR_PAD, QR_PAD))
-
-    canvas.alpha_composite(card, (center_x - card_size // 2, top_y))
+def is_dark(color: str) -> bool:
+    r, g, b = (int(color[i : i + 2], 16) for i in (1, 3, 5))
+    return (r * 299 + g * 587 + b * 114) / 1000 < 110
 
 
-def footer_height(*, has_kicker: bool, has_info: bool) -> int:
-    h = (KICKER_SLOT if has_kicker else 0) + NAME_SLOT
-    h += RULE_GAP_BEFORE + RULE_W + RULE_GAP_AFTER
-    if has_info:
-        h += INFO_CARD_H + INFO_GAP_AFTER
-    h += SUBTITLE_SLOT + GAP_BEFORE_QR + QR_CARD
-    return h
+def render(*, output: Path, title: list[str], photo: Path, color: str, qr_text: str, words: str):
+    """Draw one plaque. `words` is the HTML beside the QR code."""
+    lines = "<br>".join(html.escape(line) for line in title)
+    size = 280 if len(title) == 1 else 208  # shrunk below if a line is too wide
+    page = f"""<!doctype html><meta charset="utf-8"><style>{font_css()}{CSS}</style>
+<div class="poster"><div class="photo"><img src="{photo.as_uri()}"></div><h1>{lines}</h1>
+<div class="band" style="background:{color};color:{'#fdf0d0' if is_dark(color) else '#0e3448'}">The Lookout Beach House</div>
+<div class="burst"><div class="qr">{qr_svg(qr_text)}</div><div>{words}</div></div></div>
+<script>const h=document.querySelector("h1");let s={size};h.style.fontSize=s+"px";document.fonts.ready.then(()=>{{while(h.offsetWidth>1170&&s>120)h.style.fontSize=(s-=4)+"px"}})</script>"""
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        source, shot = Path(tmp) / "plaque.html", Path(tmp) / "plaque.png"
+        source.write_text(page, encoding="utf-8")
+        subprocess.run(
+            [CHROME, "--headless=new", f"--user-data-dir={tmp}/profile", "--hide-scrollbars", "--force-device-scale-factor=1",
+             f"--window-size={PAGE_W},{PAGE_H}", "--virtual-time-budget=5000", f"--screenshot={shot}", source.as_uri()],
+            check=True, capture_output=True, timeout=90,
+        )
+        image = Image.open(shot).convert("RGB")
+        if image.size != (PAGE_W, PAGE_H):
+            sys.exit(f"{output.name} came out {image.size}, not {(PAGE_W, PAGE_H)}")
+        image.save(output, dpi=(300, 300), optimize=True)
+    print(f"Wrote {output.relative_to(REPO_ROOT)}")
 
 
-def draw_header(canvas, draw, ink, accent):
-    house_font = load_font(FONT_SANS, 34, index=0)
-    label_y = CONTENT_TOP + 34
-    draw_tracked_text(draw, PAGE_W // 2, label_y, HOUSE_NAME, house_font, ink, tracking=5)
-    rule_y = CONTENT_TOP + 68
-    draw.line([(PAGE_W // 2 - 44, rule_y), (PAGE_W // 2 + 44, rule_y)], fill=accent, width=3)
-
-
-def draw_photo(canvas, background_path: Path, top: int, bottom: int, accent):
-    photo = fit_cover(Image.open(background_path), CONTENT_WIDTH, bottom - top).convert("RGBA")
-    photo.putalpha(rounded_mask(photo.size, radius=PHOTO_RADIUS))
-    canvas.alpha_composite(photo, (CONTENT_LEFT, top))
-    ImageDraw.Draw(canvas).rounded_rectangle(
-        [(CONTENT_LEFT, top), (CONTENT_RIGHT, bottom)], radius=PHOTO_RADIUS, outline=accent, width=2
+def render_room(room: dict):
+    render(
+        output=OUTPUT_DIR / f"{room['slug']}.png",
+        title=room["title"],
+        photo=PLAQUES_DIR / "photos" / f"{room['slug']}.jpg",
+        color=room["color"],
+        qr_text=f"{HOUSE_GUIDE_URL}/{room['url']}",
+        words=f'<p class="script">Scan for</p><p class="what">{html.escape(room["scan_for"])}</p>'
+        '<p class="small">Join the house Wi-Fi first</p>',
     )
 
 
-def draw_footer(canvas, draw, top: int, *, kicker: str | None, name: str, info: dict | None, qr_data: str, subtitle: str, ink, accent):
-    cx = PAGE_W // 2
-    y = top
-
-    if kicker:
-        kicker_font = load_font(FONT_SANS, 30, index=2)
-        draw_tracked_text(draw, cx, y + KICKER_SLOT // 2, kicker.upper(), kicker_font, accent, tracking=6)
-        y += KICKER_SLOT
-
-    name_font = fit_font(draw, name, FONT_SERIF, 0, start_size=128, max_width=CONTENT_WIDTH - 60)
-    draw_tracked_text(draw, cx, y + NAME_SLOT // 2, name, name_font, ink)
-    y += NAME_SLOT
-
-    y += RULE_GAP_BEFORE
-    draw.line([(cx - 60, y), (cx + 60, y)], fill=accent, width=RULE_W)
-    y += RULE_W + RULE_GAP_AFTER
-
-    if info:
-        card_w = CONTENT_WIDTH - 60
-        card = Image.new("RGBA", (card_w, INFO_CARD_H), WHITE + (235,))
-        card.putalpha(rounded_mask((card_w, INFO_CARD_H), radius=20))
-        canvas.alpha_composite(card, (cx - card_w // 2, y))
-
-        label_font = load_font(FONT_SANS, 22, index=2)
-        value_font = load_font(FONT_SANS, 40, index=0)
-        row_h = INFO_CARD_H // len(info)
-        for i, (label, value) in enumerate(info.items()):
-            row_cy = y + row_h * i + row_h // 2
-            draw_tracked_text(draw, cx, row_cy - 22, label.upper(), label_font, TEAL, tracking=4)
-            draw_tracked_text(draw, cx, row_cy + 18, value, value_font, TEAL)
-        y += INFO_CARD_H + INFO_GAP_AFTER
-
-    subtitle_font = load_font(FONT_SANS, 26, index=0)
-    draw_tracked_text(draw, cx, y + SUBTITLE_SLOT // 2, subtitle, subtitle_font, ink, tracking=4)
-    y += SUBTITLE_SLOT + GAP_BEFORE_QR
-
-    paste_qr_card(canvas, qr_data, cx, y)
-    y += QR_CARD
-    return y
-
-
-def render_card(
-    *,
-    background_path: Path,
-    kicker: str | None,
-    name: str,
-    qr_data: str,
-    output_path: Path,
-    card_color: tuple = TEAL,
-    info: dict | None = None,
-    subtitle: str = "SCAN FOR THE GUEST GUIDE",
-):
-    ink, accent = ink_and_accent(card_color)
-
-    canvas = Image.new("RGBA", (PAGE_W, PAGE_H), card_color + (255,))
-    draw = ImageDraw.Draw(canvas)
-
-    draw_header(canvas, draw, ink, accent)
-
-    f_height = footer_height(has_kicker=bool(kicker), has_info=bool(info))
-    photo_top = CONTENT_TOP + HEADER_H
-    photo_bottom = CONTENT_BOTTOM - PHOTO_FOOTER_GAP - f_height
-    if photo_bottom - photo_top < 300:
-        sys.exit(f"Footer content too tall for {output_path.name} — shrink a slot in generate.py")
-    draw_photo(canvas, background_path, photo_top, photo_bottom, accent)
-
-    footer_top = photo_bottom + PHOTO_FOOTER_GAP
-    bottom_used = draw_footer(
-        canvas, draw, footer_top, kicker=kicker, name=name, info=info, qr_data=qr_data, subtitle=subtitle,
-        ink=ink, accent=accent,
-    )
-    assert bottom_used <= CONTENT_BOTTOM + 1, "footer overflowed the frame"
-
-    draw.rounded_rectangle(
-        [(FRAME_MARGIN, FRAME_MARGIN), (PAGE_W - FRAME_MARGIN, PAGE_H - FRAME_MARGIN)],
-        radius=32,
-        outline=accent,
-        width=3,
-    )
-
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    rgb = Image.new("RGB", canvas.size, WHITE)
-    rgb.paste(canvas, mask=canvas.split()[3])
-    rgb.save(output_path, dpi=(300, 300), quality=95)
-    print(f"Wrote {output_path.relative_to(REPO_ROOT)}")
-
-
-def wifi_qr_payload(ssid: str, password: str, security: str) -> str:
+def wifi_qr_text(ssid: str, password: str, security: str) -> str:
     def esc(s: str) -> str:
         return re.sub(r'([\\;,:"])', r"\\\1", s)
 
@@ -316,82 +136,50 @@ def wifi_qr_payload(ssid: str, password: str, security: str) -> str:
     return f"WIFI:T:{security};S:{esc(ssid)};P:{esc(password)};;"
 
 
-def render_wifi_plaque():
-    local_config = PLAQUES_DIR / "wifi.local.yml"
-    if not local_config.exists():
+def render_wifi():
+    config = PLAQUES_DIR / "wifi.local.yml"
+    if not config.exists():
         sys.exit(
-            f"{local_config.relative_to(REPO_ROOT)} not found.\n\n"
-            "The Wi-Fi plaque needs real credentials, which must never be "
-            "committed to this public repo. Copy plaques/wifi.example.yml "
-            "to plaques/wifi.local.yml (already gitignored) and fill in "
-            "the real SSID/password, then run this again."
+            f"{config.relative_to(REPO_ROOT)} not found.\n\n"
+            "The Wi-Fi plaque needs the real network name and password, which must "
+            "never be committed to this public repo. Copy plaques/wifi.example.yml to "
+            "plaques/wifi.local.yml (git ignores it), fill it in, and run this again."
         )
-    with open(local_config) as f:
-        wifi = yaml.safe_load(f)
-
-    background = PLAQUES_DIR / "wifi-background.jpg"
-    if not background.exists():
-        background = REPO_ROOT / "docs/assets/images/house/balcony/balcony-sunset-view.jpg"
-
-    qr_data = wifi_qr_payload(wifi["ssid"], wifi["password"], wifi.get("security", "WPA"))
-
-    render_card(
-        background_path=background,
-        kicker=None,
-        name="Wi-Fi",
-        qr_data=qr_data,
-        output_path=OUTPUT_DIR / "wifi.png",
-        card_color=WIFI_COLOR,
-        info={"Network": wifi["ssid"], "Password": wifi["password"]},
-        subtitle="OR SCAN TO CONNECT",
+    wifi = yaml.safe_load(config.read_text())
+    render(
+        output=OUTPUT_DIR / "wifi.png",
+        title=["Wi-Fi"],
+        photo=PLAQUES_DIR / "photos/balcony.jpg",
+        color="#EFB88B",
+        qr_text=wifi_qr_text(wifi["ssid"], wifi["password"], wifi.get("security", "WPA")),
+        words='<p class="script">Scan to join</p>'
+        f'<p class="info"><small>Network</small>{html.escape(wifi["ssid"])}</p>'
+        f'<p class="info"><small>Password</small>{html.escape(wifi["password"])}</p>',
     )
-    print("Do not commit plaques/output/wifi.png — it encodes the Wi-Fi password.")
-
-
-def load_rooms() -> list:
-    with open(PLAQUES_DIR / "rooms.yml") as f:
-        return yaml.safe_load(f)["rooms"]
+    print("Never commit plaques/output/wifi.png: it shows the Wi-Fi password.")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("slugs", nargs="*", help="room slug(s) from plaques/rooms.yml")
-    parser.add_argument("--all", action="store_true", help="generate every room plaque")
-    parser.add_argument("--wifi", action="store_true", help="generate the Wi-Fi plaque")
-    parser.add_argument("--list", action="store_true", help="list available room slugs and exit")
+    parser.add_argument("slugs", nargs="*", help="rooms from plaques/rooms.yml")
+    parser.add_argument("--all", action="store_true", help="make every room plaque")
+    parser.add_argument("--wifi", action="store_true", help="make the Wi-Fi plaque")
+    parser.add_argument("--list", action="store_true", help="list the rooms and exit")
     args = parser.parse_args()
 
-    rooms = load_rooms()
-
+    rooms = {room["slug"]: room for room in yaml.safe_load((PLAQUES_DIR / "rooms.yml").read_text())["rooms"]}
     if args.list:
-        for room in rooms:
-            print(room["slug"])
-        return
-
-    if args.wifi:
-        render_wifi_plaque()
-        return
-
-    if not args.all and not args.slugs:
-        parser.error("pass room slug(s), --all, --wifi, or --list")
-
-    by_slug = {room["slug"]: room for room in rooms}
-    targets = rooms if args.all else [by_slug[s] for s in args.slugs if s in by_slug]
-
-    missing = [] if args.all else [s for s in args.slugs if s not in by_slug]
-    if missing:
-        parser.error(f"unknown slug(s): {', '.join(missing)} — see --list")
-
-    base_url = HOUSE_GUIDE_URL
-    for room in targets:
-        render_card(
-            background_path=REPO_ROOT / room["background"],
-            kicker=room.get("kicker"),
-            name=room["name"],
-            qr_data=f"{base_url}/{room['url']}",
-            output_path=OUTPUT_DIR / f"{room['slug']}.png",
-            card_color=hex_to_rgb(room["color"]),
-        )
+        print("\n".join(rooms))
+    elif args.wifi:
+        render_wifi()
+    elif not args.all and not args.slugs:
+        parser.error("pass room slugs, --all, --wifi, or --list")
+    else:
+        unknown = [slug for slug in args.slugs if slug not in rooms]
+        if unknown:
+            parser.error(f"unknown rooms: {', '.join(unknown)}. See --list")
+        with ThreadPoolExecutor(3) as pool:
+            list(pool.map(render_room, [rooms[slug] for slug in (rooms if args.all else args.slugs)]))
 
 
 if __name__ == "__main__":
