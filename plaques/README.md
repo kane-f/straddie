@@ -37,7 +37,7 @@ serif and a white QR card below it. Nothing ever crosses the frame line.
 
 Each room has its own background colour, drawn from the house's official
 Coastal Colour Palette (Sea Glass for the Kitchen, Sunset Clay for
-Dining, Sunlit Glow for the Cylinder bedroom, and so on) — full palette,
+Dining, Sunlit Glow for the Cylinder Beach bedroom, and so on) — full palette,
 source, and the contrast rules behind it are in
 **[plaques/DESIGN-SYSTEM.md](DESIGN-SYSTEM.md)**. Run
 `python3 plaques/swatches.py` to render a review sheet of the whole

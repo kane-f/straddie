@@ -20,9 +20,9 @@ and two lounges.
 | Bedroom | Floor | Beds | Air conditioning | Bathroom |
 | --- | --- | --- | --- | --- |
 | Main Beach | Upstairs | One queen | Yes | Ensuite |
-| Cylinder | Downstairs | One queen | Yes | Shared |
-| Frenchmans | Downstairs | One queen | Yes | Shared |
-| Flinders | Downstairs | Two singles | No | Shared |
+| Cylinder Beach | Downstairs | One queen | Yes | Shared |
+| Frenchmans Beach | Downstairs | One queen | Yes | Shared |
+| Flinders Beach | Downstairs | Two singles | No | Shared |
 
 The three downstairs bedrooms share a bathroom, with a bath and a shower, and
 a separate toilet.
