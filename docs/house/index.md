@@ -19,7 +19,7 @@ and two lounges.
 
 | Bedroom | Floor | Beds | Air conditioning | Bathroom |
 | --- | --- | --- | --- | --- |
-| Main | Upstairs | One queen | Yes | Ensuite |
+| Main Beach | Upstairs | One queen | Yes | Ensuite |
 | Cylinder | Downstairs | One queen | Yes | Shared |
 | Frenchmans | Downstairs | One queen | Yes | Shared |
 | Flinders | Downstairs | Two singles | No | Shared |
