@@ -59,10 +59,10 @@ way this revision did.
 | Balcony | Sunset Ochre | `#E07A3A` | light |
 | Bathroom | Sea Foam | `#D6E7E0` | light |
 | Laundry | Driftwood | `#DCC8AD` | light |
-| Bedroom — Main | Deep Cornflour Blue | `#26507A` | dark |
-| Bedroom — Flinders | Tide Pool | `#C9E3E6` | light |
-| Bedroom — Frenchmans | Dune Grass | `#D9E2CC` | light |
-| Bedroom — Cylinder | Sunlit Glow | `#FFD79A` | light |
+| Bedroom — Main Beach | Deep Cornflour Blue | `#26507A` | dark |
+| Bedroom — Flinders Beach | Tide Pool | `#C9E3E6` | light |
+| Bedroom — Frenchmans Beach | Dune Grass | `#D9E2CC` | light |
+| Bedroom — Cylinder Beach | Sunlit Glow | `#FFD79A` | light |
 | Wi-Fi *(utility, not a room)* | Outback Earth | `#EFB88B` | light |
 
 `Sandy Taupe` and `Soft Sand` aren't used by any current room — free to

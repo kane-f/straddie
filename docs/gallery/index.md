@@ -56,41 +56,41 @@ body: photo-wall
 Each bedroom is named after a Point Lookout beach — see
 [The House](../house/index.md#bedrooms) for the beds in each.
 
-#### Cylinder
+#### Cylinder Beach
 
 <div class="photo-grid" markdown>
 
-![Cylinder bedroom, with the window through to the balcony](../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-balcony-window.jpg){srcset="../assets/images/house/bedrooms/cylinder/thumbs/cylinder-bedroom-bed-and-balcony-window.jpg 480w, ../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-balcony-window.jpg 1600w" sizes="200px"}
+![Cylinder Beach bedroom, with the window through to the balcony](../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-balcony-window.jpg){srcset="../assets/images/house/bedrooms/cylinder/thumbs/cylinder-bedroom-bed-and-balcony-window.jpg 480w, ../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-balcony-window.jpg 1600w" sizes="200px"}
 
-![Cylinder bedroom bed and built-in closet](../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-closet.jpg){srcset="../assets/images/house/bedrooms/cylinder/thumbs/cylinder-bedroom-bed-and-closet.jpg 480w, ../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-closet.jpg 1600w" sizes="200px"}
+![Cylinder Beach bedroom bed and built-in closet](../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-closet.jpg){srcset="../assets/images/house/bedrooms/cylinder/thumbs/cylinder-bedroom-bed-and-closet.jpg 480w, ../assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-closet.jpg 1600w" sizes="200px"}
 
-![Entry hallway into the Cylinder bedroom](../assets/images/house/bedrooms/cylinder/cylinder-bedroom-entry-hallway.jpg){srcset="../assets/images/house/bedrooms/cylinder/thumbs/cylinder-bedroom-entry-hallway.jpg 480w, ../assets/images/house/bedrooms/cylinder/cylinder-bedroom-entry-hallway.jpg 1600w" sizes="200px"}
+![Entry hallway into the Cylinder Beach bedroom](../assets/images/house/bedrooms/cylinder/cylinder-bedroom-entry-hallway.jpg){srcset="../assets/images/house/bedrooms/cylinder/thumbs/cylinder-bedroom-entry-hallway.jpg 480w, ../assets/images/house/bedrooms/cylinder/cylinder-bedroom-entry-hallway.jpg 1600w" sizes="200px"}
 
 </div>
 
-#### Flinders
+#### Flinders Beach
 
 <div class="photo-grid" markdown>
 
-![Flinders bedroom closet and chair](../assets/images/house/bedrooms/flinders/flinders-bedroom-closet-and-chair.jpg){srcset="../assets/images/house/bedrooms/flinders/thumbs/flinders-bedroom-closet-and-chair.jpg 480w, ../assets/images/house/bedrooms/flinders/flinders-bedroom-closet-and-chair.jpg 1600w" sizes="200px"}
+![Flinders Beach bedroom closet and chair](../assets/images/house/bedrooms/flinders/flinders-bedroom-closet-and-chair.jpg){srcset="../assets/images/house/bedrooms/flinders/thumbs/flinders-bedroom-closet-and-chair.jpg 480w, ../assets/images/house/bedrooms/flinders/flinders-bedroom-closet-and-chair.jpg 1600w" sizes="200px"}
 
-![Flinders bedroom, surf-themed prints above the bed](../assets/images/house/bedrooms/flinders/flinders-bedroom-single-bed-and-surf-art.jpg){srcset="../assets/images/house/bedrooms/flinders/thumbs/flinders-bedroom-single-bed-and-surf-art.jpg 480w, ../assets/images/house/bedrooms/flinders/flinders-bedroom-single-bed-and-surf-art.jpg 1600w" sizes="200px"}
+![Flinders Beach bedroom, surf-themed prints above the bed](../assets/images/house/bedrooms/flinders/flinders-bedroom-single-bed-and-surf-art.jpg){srcset="../assets/images/house/bedrooms/flinders/thumbs/flinders-bedroom-single-bed-and-surf-art.jpg 480w, ../assets/images/house/bedrooms/flinders/flinders-bedroom-single-bed-and-surf-art.jpg 1600w" sizes="200px"}
 
-![Flinders bedroom, twin bed by the window](../assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg){srcset="../assets/images/house/bedrooms/flinders/thumbs/flinders-bedroom-twin-bed-and-window.jpg 480w, ../assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg 1600w" sizes="200px"}
+![Flinders Beach bedroom, twin bed by the window](../assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg){srcset="../assets/images/house/bedrooms/flinders/thumbs/flinders-bedroom-twin-bed-and-window.jpg 480w, ../assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg 1600w" sizes="200px"}
 
 </div>
 
-#### Frenchmans
+#### Frenchmans Beach
 
 <div class="photo-grid" markdown>
 
-![Frenchmans bedroom artwork and chair](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-artwork-and-chair.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-artwork-and-chair.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-artwork-and-chair.jpg 1600w" sizes="200px"}
+![Frenchmans Beach bedroom artwork and chair](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-artwork-and-chair.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-artwork-and-chair.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-artwork-and-chair.jpg 1600w" sizes="200px"}
 
-![Frenchmans bedroom bed and built-in wardrobe](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-wardrobe.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-bed-and-wardrobe.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-wardrobe.jpg 1600w" sizes="200px"}
+![Frenchmans Beach bedroom bed and built-in wardrobe](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-wardrobe.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-bed-and-wardrobe.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-wardrobe.jpg 1600w" sizes="200px"}
 
-![Frenchmans bedroom, with windows over the street](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-windows.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-bed-and-windows.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-windows.jpg 1600w" sizes="200px"}
+![Frenchmans Beach bedroom, with windows over the street](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-windows.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-bed-and-windows.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-windows.jpg 1600w" sizes="200px"}
 
-![Frenchmans bedroom chair by the window](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-chair-and-street-view.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-chair-and-street-view.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-chair-and-street-view.jpg 1600w" sizes="200px"}
+![Frenchmans Beach bedroom chair by the window](../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-chair-and-street-view.jpg){srcset="../assets/images/house/bedrooms/frenchmans/thumbs/frenchmans-bedroom-chair-and-street-view.jpg 480w, ../assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-chair-and-street-view.jpg 1600w" sizes="200px"}
 
 </div>
 

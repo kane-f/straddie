@@ -84,7 +84,7 @@ rooms:
     color_name: Deep Cornflour Blue
 
   - slug: bedroom-flinders
-    name: Flinders
+    name: Flinders Beach
     kicker: Bedroom
     url: house/bedrooms/flinders/
     background: docs/assets/images/house/bedrooms/flinders/flinders-bedroom-twin-bed-and-window.jpg
@@ -92,7 +92,7 @@ rooms:
     color_name: Tide Pool
 
   - slug: bedroom-frenchmans
-    name: Frenchmans
+    name: Frenchmans Beach
     kicker: Bedroom
     url: house/bedrooms/frenchmans/
     background: docs/assets/images/house/bedrooms/frenchmans/frenchmans-bedroom-bed-and-wardrobe.jpg
@@ -100,7 +100,7 @@ rooms:
     color_name: Dune Grass
 
   - slug: bedroom-cylinder
-    name: Cylinder
+    name: Cylinder Beach
     kicker: Bedroom
     url: house/bedrooms/cylinder/
     background: docs/assets/images/house/bedrooms/cylinder/cylinder-bedroom-bed-and-closet.jpg
