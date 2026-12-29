@@ -1,103 +1,62 @@
 # Room plaques
 
-Generates print-ready 5x7" door plaques: a background photo, the room
-name, and a QR code linking to that room's page in the guest guide.
-Print each as a 5x7" photo, mount in a frame, and stick it on the wall
-near the room's door.
+A 5x7" plaque for each room: a photo, the room's name, and a QR code that opens
+the room's page in the house guide. They use the same poster style as the guest
+guides, with the fonts and colours from [`theme/`](../theme/README.md).
 
-This is a print asset pipeline, separate from the website — nothing here
-gets deployed by `mkdocs build`. For the full design rationale (palette,
-layout, typography, contrast rules), see
-[plaques/DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) — this file is the quick
-start.
+They're for printing only. `mkdocs build` doesn't publish them.
 
-## Quick start
+## Make them
+
+Needs a Mac with Google Chrome.
 
 ```bash
 pip install -r plaques/requirements.txt
-python3 plaques/generate.py kitchen          # one room
-python3 plaques/generate.py --all            # every room
-python3 plaques/generate.py --list           # see available slugs
+python3 plaques/generate.py kitchen     # one room
+python3 plaques/generate.py --all       # every room
+python3 plaques/generate.py --list      # the room names to use
 ```
 
-Output lands in `plaques/output/` as 1500x2100px PNGs — 5x7" at 300 DPI,
-ready to send to a photo lab. Room plaques are tracked in git (they're
-the actual deliverable); `wifi.png` and `swatches.png` are gitignored —
-see [Why the Wi-Fi output isn't committed](#why-the-wi-fi-output-isnt-committed).
+They're saved in `plaques/output/` as 1500x2100px PNGs, which is 5x7" at 300 DPI.
 
-## The design system
+## Change a room
 
-Every plaque shares one template (`render_card()` in `generate.py`) so
-they read as a set once framed around the house — a solid colour card
-with an amber (or bronze, on pale cards) frame line inset from the edge,
-"THE LOOKOUT BEACH HOUSE" up top, the room photo as its own
-rounded-corner panel (not a full-bleed background — there's no
-legibility fight between photo and text), then the room name in Didot
-serif and a white QR card below it. Nothing ever crosses the frame line.
+Edit `plaques/rooms.yml`, then make that room again. Keep each title and colour
+the same as in the house guide, so the plaque matches the page it opens.
 
-Each room has its own background colour, drawn from the house's official
-Coastal Colour Palette (Sea Glass for the Kitchen, Sunset Clay for
-Dining, Sunlit Glow for the Cylinder Beach bedroom, and so on) — full palette,
-source, and the contrast rules behind it are in
-**[plaques/DESIGN-SYSTEM.md](DESIGN-SYSTEM.md)**. Run
-`python3 plaques/swatches.py` to render a review sheet of the whole
-palette (written to `plaques/output/swatches.png`, gitignored — it's a
-working file, not a deliverable) before generating real plaques from a
-colour change.
+## Touch up a photo
 
-Fonts are constants at the top of `generate.py`
-(`FONT_SERIF`/`FONT_SANS`) — currently macOS system fonts (Didot,
-Futura), so if you're generating on Linux/Windows you'll need to point
-those at substitutes you have installed.
+The plaques use touched-up copies in `plaques/photos/`: straighter walls, better
+light, and truer colours. Nothing is added to or removed from a room, and the
+untouched photos are kept in git. To redo one, or after changing `original` in
+`rooms.yml`:
 
-## Adding or changing a room
-
-Edit `plaques/rooms.yml`. Each entry is:
-
-```yaml
-- slug: kitchen                # output filename: plaques/output/kitchen.png
-  name: Kitchen                # large text on the plaque
-  kicker: Bedroom               # optional small-caps text above the name
-  url: house/kitchen/           # path on the house guide —
-                                 # the QR links to HOUSE_GUIDE_URL + this path
-  background: docs/assets/images/house/kitchen/kitchen-island-and-cooktop.jpg
-  color: "#B3D6CE"              # background colour — see DESIGN-SYSTEM.md
-  color_name: Sea Glass
+```bash
+pip install opencv-python-headless scipy
+python3 plaques/touch_up.py kitchen
+python3 plaques/generate.py kitchen
 ```
 
-Then run `python3 plaques/generate.py <slug>`.
+The settings for each photo are at the top of `touch_up.py`. The plaque's title
+covers the bottom left, so keep the best part of the room above it.
 
-**Backgrounds:** the current entries reuse existing room-gallery photos as
-placeholders. The photo panel crops to roughly 4:3 (centred), which suits
-most of the existing gallery shots reasonably well — but the crop is
-always centred, so keep the room's key feature in the middle of the
-frame. When new photos are shot specifically for the plaques, a shot with
-some breathing room on all four sides will crop the most predictably.
+## The QR codes
+
+The QR codes open `stay.straddie.link`, which only works on the house Wi-Fi, so
+each plaque says to join it first.
 
 ## The Wi-Fi plaque
 
 ```bash
 cp plaques/wifi.example.yml plaques/wifi.local.yml
-# edit plaques/wifi.local.yml with the real network name/password
+# put the real network name and password in plaques/wifi.local.yml
 python3 plaques/generate.py --wifi
 ```
 
-Same template, but the body shows the network name and password as text
-(for anyone without a camera handy) plus a QR code that auto-connects
-compatible phones.
+**Never commit `wifi.local.yml` or `output/wifi.png`.** This repo is public, and
+the picture shows the password. Git ignores both.
 
-### Why the Wi-Fi output isn't committed
+## Print them
 
-This repo is public, and the Wi-Fi QR code encodes the password
-directly — so the *image*, not just `wifi.local.yml`, is a secret. Both
-`plaques/wifi.local.yml` and `plaques/output/wifi.png` are gitignored.
-Generate locally, print, done — nothing Wi-Fi-related should ever be
-committed. Room plaques don't have this problem and are tracked
-normally.
-
-## Printing
-
-- Order as a standard 5x7" photo print (matte finish resists glare from
-  the QR code better than glossy).
-- Any 5x7" frame works — the amber inset line in the design leaves a
-  natural mat/border so the print doesn't feel cropped by the frame.
+- Order 5x7" photo prints. Choose matte, because glare can stop a QR code scanning.
+- Any 5x7" frame works. The cream edge is there for the frame to cover.
